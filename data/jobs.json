@@ -19,7 +19,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-08-19",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "yoe_min": null,
     "yoe_max": null
@@ -46,7 +46,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f83f985112b1": {
@@ -71,7 +71,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-09-14",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "828a5681e7ef": {
@@ -94,7 +94,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "81575e268768": {
@@ -119,7 +119,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "55c6f9e9b17d": {
@@ -144,7 +144,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-11-17",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "13ee8a5748f3": {
@@ -169,7 +169,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fb6ebcc10173": {
@@ -194,7 +194,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "33ba556771bb": {
@@ -217,7 +217,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7256d9b484cf": {
@@ -243,7 +243,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a327f664ec6c": {
@@ -273,7 +273,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9c0dc21f2b06": {
@@ -303,30 +303,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "9aa1a3dcab85": {
-    "company": "Capital One",
-    "title": "Full-stack Engineer 4 (Manager, IC)",
-    "location": "McLean, VA",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007838-1",
-    "description": "Full-stack Engineer 4 (Manager, IC)",
-    "posted_at": "2026-12-21",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 150,
-    "sponsor_cert": 100.0,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6c34acf09d7b": {
@@ -354,7 +331,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1b121e7defe4": {
@@ -383,7 +360,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1221193c51c9": {
@@ -410,7 +387,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b1115e74231a": {
@@ -436,7 +413,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5616cd601845": {
@@ -466,30 +443,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "7cb83add7de4": {
-    "company": "Expedia Group",
-    "title": "Senior Software Development Engineer",
-    "location": "Washington - Seattle Cam",
-    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer_R-111084-1",
-    "description": "Senior Software Development Engineer",
-    "posted_at": "2026-12-23",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 96,
-    "sponsor_cert": 100.0,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "37b2bc92fa39": {
@@ -498,7 +452,7 @@
     "location": "California, San Francisc",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964",
     "description": "Senior Software Engineer - Management Plane Engineering",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -509,10 +463,10 @@
     "sponsor_cert": 85.3,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6cef6ba24ae6": {
@@ -521,7 +475,7 @@
     "location": "California, San Francisc",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer_JR368846",
     "description": "Principal Software Engineer, Infrastructure & Service Mesh",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -532,10 +486,10 @@
     "sponsor_cert": 85.3,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2991ba4e721d": {
@@ -559,10 +513,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4e2b2b88b8d2": {
@@ -592,37 +546,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "392de02a2e49": {
-    "company": "Flatiron Health",
-    "title": "Senior Red Team Security Engineer",
-    "location": "San Francisco, Californi  +1 more",
-    "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8504749",
-    "description": "<p>Reimagine the infrastructure of cancer care within a community that values integrity, inspires growth, and is uniquely positioned to create a more modern, connected oncology ecosystem.&nbsp;</p> <p>We're looking for a Senior Red Team Security Engineer to help us accomplish our mission to improve and extend lives by learning from the experience of every person with cancer. Flatiron Health is a healthtech company using data for good to power smarter care for every person with cancer, around the world. Are you ready to be the next changemaker in cancer care?</p> <p><strong>What You'll Do</strong></p> <p>On the Security team, you'll be part of Flatirons Product Security Team and act as a realistic adversary against our products, cloud environments, and corporate systems, so we find weaknesses before real attackers do. You'll work with our detection and engineering teams to turn every finding into a fix, using AI-assisted tooling to scale our testing. In addition, you will:</p> <ul> <li>Independently plan and lead red team engagements that emulate real-world threat actors against Flatiron's cloud, corporate, and product environments, from initial access through lateral movement, privilege escalation, and objective-based data access.</li> <li>Run deep penetration tests and threat modeling on web applications, APIs, and cloud infrastructure (AWS/GCP), with a focus on identity, access, and trust-boundary weaknesses.</li> <li>Lead purple team exercises with Detection &amp; Response to test our alerting and response against MITRE ATT&amp;CK techniques, and retest after fixes to confirm they hold.</li> <li>Build and maintain offensive tooling and automation, including AI-assisted workflows, so assessments are faster, repeatable, and well documented.</li> <li>Test Flatiron's AI-enabled applications and agentic tools for risks such as prompt injection, tool abuse, and unintended data exposure.</li> <li>Shape the red team roadmap, partner with engineering and security leaders to prioritize and close findings, and mentor teammates on offensive tradecraft and reporting.</li> </ul> <p><strong>Who You Are</strong></p> <p>You're a security engineer who enjoys thinking like an attacker and cares just as much about getting the fix shipped. You're a kind, collaborative problem-solver who gives and seeks candid feedback and stays calm under pressure. In addition:</p> <ul> <li>You have 6+ years of experience in red teaming, penetration testing, or offensive security, including a track record of independently leading complex engagements and finding non-trivial vulnerabilities.</li> <li>You have attacked cloud environments (AWS and/or GCP), including identity and access misconfigurations, and modern application stacks such as containers and CI/CD pipelines.</li> <li>You know adversary tradecraft and the MITRE ATT&amp;CK and ATLAS framework well, and how defensive tools such as EDR and SIEM detect (and miss) attacker behavior.</li> <li>You build reliable offensive autom",
-    "posted_at": "2026-12-19T20:12:01-05:00",
-    "source": "greenhouse",
-    "yoe_min": 6,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 64,
-    "matched_skills": [
-      "go",
-      "api",
-      "aws",
-      "gcp",
-      "ci/cd",
-      "llm"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d2b17d7ae46b": {
@@ -652,7 +576,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0da83ac0b3ae": {
@@ -680,7 +604,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "dfd00afd2d12": {
@@ -707,10 +631,10 @@
       "llm",
       "agent"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7f2419a1e183": {
@@ -737,10 +661,10 @@
       "claude",
       "llm"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "608ebd6017a9": {
@@ -768,7 +692,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "15142b38c7c5": {
@@ -798,7 +722,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "741767acc937": {
@@ -828,7 +752,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b7fdaaa274e4": {
@@ -856,7 +780,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "509de640da88": {
@@ -886,7 +810,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "234c7128f16b": {
@@ -914,7 +838,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ed620fcead59": {
@@ -943,7 +867,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1dbd2597e693": {
@@ -973,7 +897,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "835f2402531b": {
@@ -1003,7 +927,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7aed36e219ef": {
@@ -1030,7 +954,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "00ece2bc143b": {
@@ -1059,7 +983,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "eccd6ebcb6a4": {
@@ -1089,7 +1013,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "67dc36dd8d18": {
@@ -1117,7 +1041,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "07875fc3ab2e": {
@@ -1147,7 +1071,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a3e285c8cd03": {
@@ -1177,7 +1101,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ecbff0e85de4": {
@@ -1205,7 +1129,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6b91532b4d9a": {
@@ -1235,7 +1159,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "359eab0c85e0": {
@@ -1265,7 +1189,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3e3355f3272c": {
@@ -1292,7 +1216,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fbadebc5192d": {
@@ -1322,7 +1246,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "af24e6dad166": {
@@ -1349,7 +1273,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "28c252ccb847": {
@@ -1376,7 +1300,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2ea99024d29a": {
@@ -1404,7 +1328,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "364c113bb559": {
@@ -1432,7 +1356,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "aa9d1a479248": {
@@ -1460,7 +1384,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "aade3c88a315": {
@@ -1489,7 +1413,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0d568c08f949": {
@@ -1517,7 +1441,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "62312fd139ab": {
@@ -1546,7 +1470,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f4a74d6bfceb": {
@@ -1575,7 +1499,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "489d1d82f986": {
@@ -1603,7 +1527,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a061526c2b6f": {
@@ -1630,7 +1554,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2e71ecc484cd": {
@@ -1658,7 +1582,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3fe7f74e9ad8": {
@@ -1685,7 +1609,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1be95b81e03b": {
@@ -1694,7 +1618,7 @@
     "location": "California, San Francisc",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
     "description": "Staff Software Engineer, Data Infrastructure",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -1705,10 +1629,10 @@
     "sponsor_cert": 85.3,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c85476c6292f": {
@@ -1735,7 +1659,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7a93dd9ecfba": {
@@ -1764,7 +1688,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5190daf117cb": {
@@ -1791,7 +1715,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "80a6b89e93d8": {
@@ -1819,7 +1743,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f1cbea608203": {
@@ -1849,7 +1773,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5253124e12b3": {
@@ -1878,7 +1802,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "45deb717d1f1": {
@@ -1908,7 +1832,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d539dc01d972": {
@@ -1937,7 +1861,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a0541d187673": {
@@ -1967,7 +1891,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "923640332df0": {
@@ -1995,7 +1919,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "862a3747c53e": {
@@ -2025,7 +1949,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1177ab7f6ed3": {
@@ -2055,7 +1979,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "42e4b1f1b5ab": {
@@ -2085,7 +2009,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "388b0b74615e": {
@@ -2113,7 +2037,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ae0731cf04b8": {
@@ -2141,7 +2065,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "942ed06da26b": {
@@ -2150,7 +2074,7 @@
     "location": "Plano TX",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Senior-Staff-Full-Stack-Engineer---Real-Time-Systems---Cloud-Architecture_R1008041-2",
     "description": "Senior Staff Full Stack Engineer - Real-Time Systems & Cloud Architecture",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -2161,10 +2085,10 @@
     "sponsor_cert": 100.0,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3e716e2e5b54": {
@@ -2194,7 +2118,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ac2b4383408b": {
@@ -2221,7 +2145,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "60958a6e3a79": {
@@ -2247,14 +2171,14 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "82c1d3ffc101": {
     "company": "Activate Care",
     "title": "Software Engineer",
     "location": "Indiana, United States  +2 more",
-    "url": "https://jobs.workable.com/view/v3aS73pr3gjnNr5qw1LGvY/remote-software-engineer-in-indiana-at-activate-care",
+    "url": "https://jobs.workable.com/view/fEx8Ekk9ufDwUmqtRNojLc/remote-software-engineer-in-texas-at-activate-care",
     "description": "Job Location: Remote - Applicants must reside within MA, IN, TX to be considered FLSA Status: Exempt About Activate Care: At Activate Care, we\u2019re on a mission to improve health equity and drive better health outcomes across the country. Our Care Link platform enables healthcare and community organizations to coordinate care for populations challenged with health-related social needs (HRSN). Path Assist is our tech-enabled community health worker program for HRSN that uses an evidence-based, structured intervention to help individuals build confidence managing their health and accessing the resources they need. Our goal is simple: increase health confidence, improve self-efficacy, and reduce inappropriate healthcare spending. About the Role: Our platform helps healthcare providers and community organizations coordinate care for individuals facing complex medical and social challenges. The systems we build support real-time collaboration across health records, referral networks, and community services. As a Software Engineer at Activate Care, you will help design and build the tools that power this coordination. You will work alongside experienced engineers, product managers, and designers to deliver high-quality software that directly supports organizations improving outcomes for vulnerable populations. You\u2019ll contribute across the full development lifecycle\u2014from designing solutions and writing production code to improving system quality and participating in technical discussions within your team. Responsibilities: Implement well-specified features with guidance from senior engineers. Write clean, maintainable, and well-tested code that supports system reliability and scalability. Contribute to responsive web applications and progressive web apps. Participate in code reviews, technical discussions, and team ceremonies. Write and maintain automated tests to ensure system reliability. Collaborate with product and design teams to deliver user-focused solutions. Document code, specifications, and workflows for clarity and reusability. Learn and apply prompt engineering, AI-assisted dev tools, and automation frameworks to accelerate productivity.",
     "posted_at": "2026-12-21",
     "source": "workable",
@@ -2273,7 +2197,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "41fa666d66fc": {
@@ -2303,7 +2227,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c483069543ca": {
@@ -2330,7 +2254,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f05ef0e059dd": {
@@ -2360,7 +2284,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d19351d57a4d": {
@@ -2390,7 +2314,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8ead2c4e7678": {
@@ -2419,7 +2343,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "16189de95d5f": {
@@ -2449,7 +2373,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "18d8865b05bb": {
@@ -2479,7 +2403,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3d84d2c8bcfb": {
@@ -2509,7 +2433,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d9fe12036d02": {
@@ -2539,7 +2463,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ee020c207efb": {
@@ -2566,10 +2490,10 @@
       "rds",
       "kubernetes"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "12750a67ed91": {
@@ -2593,10 +2517,10 @@
       "go",
       "rds"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "50e2c492f858": {
@@ -2623,10 +2547,10 @@
       "api",
       "aws"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "13717bfc016a": {
@@ -2653,10 +2577,10 @@
       "rag",
       "mcp"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a1ee39be6e50": {
@@ -2686,7 +2610,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "cd161e335a06": {
@@ -2715,7 +2639,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "45cfb38e08a7": {
@@ -2745,7 +2669,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "822b357ae9ec": {
@@ -2772,10 +2696,10 @@
       "aws",
       "llm"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "be67a0658cc4": {
@@ -2803,7 +2727,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "408a5b5f461e": {
@@ -2832,7 +2756,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fa6d86e0ecf6": {
@@ -2860,7 +2784,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "82409ed75c21": {
@@ -2888,7 +2812,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0ad12bfdea72": {
@@ -2897,7 +2821,7 @@
     "location": "California - San Francis",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Member-of-Technical-Staff---Core-Migration_JR371615",
     "description": "Principal Member of Technical Staff - Core Migration",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -2908,10 +2832,10 @@
     "sponsor_cert": 85.3,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2b3aecbe3859": {
@@ -2920,7 +2844,7 @@
     "location": "California, San Francisc",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Lead-AI-Engineer---Agent-Optimization---RL_JR373421",
     "description": "Lead AI Engineer - Agent Optimization & RL",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -2933,10 +2857,10 @@
     "matched_skills": [
       "agent"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fbc8103e79cb": {
@@ -2963,7 +2887,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8793f44f0f9d": {
@@ -2972,7 +2896,7 @@
     "location": "Washington, Bellevue",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641",
     "description": "Senior Member of Technical Staff: Autonomous AI Security",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -2983,10 +2907,10 @@
     "sponsor_cert": 85.3,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7a42c046aa18": {
@@ -3014,7 +2938,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "66f1fac1e0c5": {
@@ -3042,7 +2966,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "27fbe19c0e20": {
@@ -3070,7 +2994,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7e3e43d57cdf": {
@@ -3098,7 +3022,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5e31f0abfdd1": {
@@ -3128,7 +3052,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9e6786ceb269": {
@@ -3158,7 +3082,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ee6d48876995": {
@@ -3188,7 +3112,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a43f85b509d9": {
@@ -3218,35 +3142,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "66a8697d28ca": {
-    "company": "AbbVie",
-    "title": "Data Scientist (Computer Vision & Machine Learning)",
-    "location": "Irvine, CA, United State",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017572346",
-    "description": "Data Scientist (Computer Vision & Machine Learning)",
-    "posted_at": "2026-12-21T21:37:37.511Z",
-    "source": "smartrecruiters",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 26,
-    "sponsor_cert": 96.2,
-    "match_score": 52,
-    "matched_skills": [
-      "go",
-      "rds",
-      "gcp",
-      "rag"
-    ],
-    "age_days": 6,
-    "fresh": false,
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "480341326392": {
@@ -3276,7 +3172,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "42b02446f25e": {
@@ -3305,7 +3201,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a3a7f56c68cf": {
@@ -3332,7 +3228,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "bcdd3fb6e6e0": {
@@ -3362,7 +3258,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4b29d084152b": {
@@ -3392,7 +3288,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6925cbffb1b5": {
@@ -3422,7 +3318,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "64ed9039b75b": {
@@ -3445,7 +3341,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ab360d0661be": {
@@ -3468,7 +3364,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0168a12fdd04": {
@@ -3498,7 +3394,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "103641ebbd18": {
@@ -3525,7 +3421,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d1960c0371e6": {
@@ -3555,7 +3451,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "414684d18078": {
@@ -3584,7 +3480,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "259f659b0ae7": {
@@ -3614,7 +3510,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0fe59c99679a": {
@@ -3637,7 +3533,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8c146a91e0a3": {
@@ -3666,7 +3562,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1615228eafab": {
@@ -3696,7 +3592,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fa6387e0f744": {
@@ -3723,7 +3619,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a8a662edb76f": {
@@ -3750,7 +3646,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "be7c08eb0b4e": {
@@ -3777,10 +3673,10 @@
       "rds",
       "ci/cd"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "85b0eb054fbc": {
@@ -3807,10 +3703,10 @@
       "api",
       "aws"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3874d1da62e8": {
@@ -3833,19 +3729,19 @@
       "rds",
       "system design"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b0eb4ba5859e": {
     "company": "SpaceX",
     "title": "RFIC Design Engineer (RFIC Engineering)",
     "location": "Irvine, CA  +2 more",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8996216002?gh_jid=8996216002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996267002?gh_jid=8996267002",
     "description": "<div class=\"content-intro\"><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>RFIC DESIGN ENGINEER (RFIC ENGINEERING)</strong></p> <div> <p>At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system \u2013 thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We\u2019ve only begun to scratch the surface of Starlink\u2019s potential global impact and are looking for best-in-class engineers to help maximize Starlink\u2019s utility for communities and businesses around the globe.&nbsp;</p> </div> <div> <p><span data-teams=\"true\"><span class=\"ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak\">We are seeking a motivated, proactive, and intellectually curious RF/Analog IC engineer who will work alongside world-class cross-disciplinary teams (systems, firmware, architecture, design, validation, product engineering). In this role, you will be developing cutting-edge next-generation RFICs for deployment in space and ground infrastructures around the globe. These chips are enabling connectivity in places it has previously not been available, affordable or reliable. Join us to help deliver cutting-edge solutions that will expand the performance and capabilities of the Starlink network.&nbsp;</span></span></p> </div> <p><strong>RESPONSIBILITIES:</strong></p> <ul> <li>Design, simulate and model RF/analog/mixed-signal circuits and systems&nbsp;</li> <li>Derive specifications for the RFIC subsystems and circuits&nbsp;</li> <li>Develop Analog/Mixed-Signal/RF/microwave circuits in SiGe or CMOS processes&nbsp;</li> <li>Work with system architects, modem/DSP and ASIC engineers to partition functions between hardware and software domains&nbsp;</li> <li>Perform IC floor planning and layout&nbsp;</li> <li>Model package and external parasitic components&nbsp;</li> <li>Evaluate and characterize prototypes of the design&nbsp;</li> <li>Characterize and analyze full radio performance&nbsp;</li> <li>Assist in the development of automated test lab equipment for lab measurements&nbsp;</li> <li>Work with manufacturing engineers on production testing and qualification of the RFIC components and systems&nbsp;</li> </ul> <p><strong>BASIC QUALIFICATIONS:</strong></p> <ul> <li>Bachelor's degree in electrical engineering, computer engineering, or computer science&nbsp;</li> <li>2+ years of RF integrated circuit experience&nbsp;</li> </ul> <p><s",
-    "posted_at": "2026-12-22T15:25:37-05:00",
+    "posted_at": "2026-12-21T21:34:07-05:00",
     "source": "greenhouse",
     "yoe_min": 2,
     "yoe_max": null,
@@ -3860,10 +3756,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "259f536b2a41": {
@@ -3889,10 +3785,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e58c8d0eb51f": {
@@ -3917,10 +3813,10 @@
       "docker",
       "ci/cd"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "daeacd3a6051": {
@@ -3946,10 +3842,10 @@
       "api",
       "rag"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "635ccbdd1de1": {
@@ -3979,7 +3875,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5f1291c58a35": {
@@ -4008,7 +3904,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b83cfaa1cf4c": {
@@ -4038,7 +3934,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "97b438c98fc2": {
@@ -4068,7 +3964,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "66e1f02fdfca": {
@@ -4098,7 +3994,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "165f57b5d995": {
@@ -4127,7 +4023,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "92ac37d1ea8f": {
@@ -4157,7 +4053,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "461889028bc6": {
@@ -4187,7 +4083,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ba11688f0f63": {
@@ -4214,7 +4110,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "60866610e919": {
@@ -4244,7 +4140,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5e66f15cd357": {
@@ -4274,7 +4170,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ac757af89c12": {
@@ -4304,7 +4200,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6b31673da142": {
@@ -4334,7 +4230,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b2e036eac0f4": {
@@ -4364,7 +4260,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2da5a3e59f53": {
@@ -4394,7 +4290,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8d77dde0f1d6": {
@@ -4419,7 +4315,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0fb51d1cda5d": {
@@ -4446,7 +4342,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5551d1fb20b3": {
@@ -4455,7 +4351,7 @@
     "location": "San Francisco CA",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Staff-Full-stack-Engineer--Director-IC----Enterprise-Data-Platform_R1008094-1",
     "description": "Staff Full-stack Engineer (Director IC) - Enterprise Data Platform",
-    "posted_at": "2026-12-23",
+    "posted_at": "2026-12-22",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -4466,10 +4362,10 @@
     "sponsor_cert": 100.0,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f4c516e1864e": {
@@ -4478,7 +4374,7 @@
     "location": "Plano TX",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Manager--Full-stack-Engineer_R1008069-1",
     "description": "Manager, Full-stack Engineer",
-    "posted_at": "2026-12-23",
+    "posted_at": "2026-12-22",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -4489,10 +4385,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2a544f12ec9f": {
@@ -4522,7 +4418,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "00eb8cc95f2b": {
@@ -4552,7 +4448,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "cc7745237749": {
@@ -4580,7 +4476,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "73eb32312575": {
@@ -4607,7 +4503,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0161a1287ef7": {
@@ -4637,7 +4533,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e009c1b826a3": {
@@ -4667,7 +4563,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "186535ee0149": {
@@ -4697,7 +4593,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "308559bcca87": {
@@ -4720,7 +4616,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "dce4bf30a7d5": {
@@ -4743,7 +4639,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "37219088e69e": {
@@ -4770,10 +4666,10 @@
       "llm",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6811a11d2720": {
@@ -4803,7 +4699,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "65e5af822608": {
@@ -4833,7 +4729,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c38d481196d1": {
@@ -4863,7 +4759,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "809a67f27a40": {
@@ -4891,7 +4787,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7375401f6b3a": {
@@ -4921,7 +4817,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "21d0332f8942": {
@@ -4951,7 +4847,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8e1dee29eef8": {
@@ -4978,10 +4874,10 @@
       "api",
       "rds"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1e7bc43f7c7f": {
@@ -5010,7 +4906,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5124a9d1b54d": {
@@ -5040,7 +4936,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6b674ae7500f": {
@@ -5069,7 +4965,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d0c13b8c46d3": {
@@ -5099,7 +4995,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2da104e5777c": {
@@ -5129,7 +5025,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "21f452fec8a8": {
@@ -5159,7 +5055,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b9bcc766db56": {
@@ -5184,10 +5080,10 @@
       "rds",
       "system design"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b380a4700dc4": {
@@ -5214,7 +5110,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6d5a21204f93": {
@@ -5240,7 +5136,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "97e9b97da90d": {
@@ -5266,7 +5162,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "632bd79f2115": {
@@ -5296,16 +5192,16 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a50bd55db20d": {
     "company": "SpaceX",
     "title": "Sr. Software Security Engineer, Infrastructure (Starlink)",
     "location": "Hawthorne, CA  +1 more",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8997853002?gh_jid=8997853002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997873002?gh_jid=8997873002",
     "description": "<div class=\"content-intro\"><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SOFTWARE SECURITY ENGINEER, INFRASTRUCTURE (STARLINK)</strong></p> <p>At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and serves millions of users worldwide. We design, build, and operate all parts of the system \u2013 thousands of satellites and all of the space-ground infrastructure necessary for a constellation of that size. As we scale the constellation to hundreds of thousands of satellites, and become a foundation of global connectivity both on earth (and in space), we are looking for excellent engineers to help us build secure, defensible systems from the ground up.<br>In this role, you will influence the security of software across our space and terrestrial systems. Ideally, you have notable skills in one or more of the following:</p> <ul> <li>Kubernetes and container platform security</li> <li>Infrastructure as code and platform security</li> <li>Cluster access control, admission control, and policy</li> <li>Network policy and service identity</li> <li>Container image and software supply-chain security</li> <li>Linux and operating system security for distributed infrastructure</li> <li>Software engineering</li> </ul> <p><strong>RESPONSIBILITIES:</strong></p> <ul> <li>Design and build security infrastructure for Starlink platforms, including Kubernetes clusters, workload isolation, and other security-critical platform services</li> <li>Develop security features for the infrastructure that runs our router, dish, gateways, satellites, and supporting software</li> <li>Design secure configuration, identity, and network controls into how infrastructure is built, deployed, and operated, including factory and provisioning environments</li> <li>Maintain existing production infrastructure and improve security posture via both direct implementation and recommendations to other teams</li> <li>Build prototypes and help identify, design, and test improvements to cluster hardening, policy enforcement, workload isolation, and secure delivery of infrastructure</li> <li>Further our mission of providing secure and reliable Internet to underserved communities</li> </ul> <p><strong>BASIC QUALIFICATIONS:</strong></p> <ul> <li>Bachelor's degree in computer science or another STEM discipline and 5+ years of professional experience in security software development; OR 7+ years of professional experience in security software development in lieu of a degree</li> <li>Experience with one or more software development languages (i.e. Python, C++, Golang)</li> <li>Experience designing ",
-    "posted_at": "2026-12-22T19:00:29-05:00",
+    "posted_at": "2026-12-22T19:00:30-05:00",
     "source": "greenhouse",
     "yoe_min": 7,
     "yoe_max": null,
@@ -5326,7 +5222,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c843b7744acc": {
@@ -5353,7 +5249,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "eef71c2f761a": {
@@ -5383,7 +5279,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8dcc45d806f8": {
@@ -5411,7 +5307,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c9a0cee303c6": {
@@ -5441,7 +5337,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9156a5732fce": {
@@ -5471,7 +5367,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "26ca4395bce3": {
@@ -5501,7 +5397,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "69e9d4562984": {
@@ -5531,7 +5427,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ee17ef54cb27": {
@@ -5559,7 +5455,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9ebc13ad8b5a": {
@@ -5588,7 +5484,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3f657a7db713": {
@@ -5618,7 +5514,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b9b97e9bea12": {
@@ -5647,37 +5543,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "c74c169463b0": {
-    "company": "Bosch",
-    "title": "Senior Software Engineer \u2013 Enterprise Agentic AI Platform",
-    "location": "Sunnyvale, CA, United St",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168616323",
-    "description": "Senior Software Engineer \u2013 Enterprise Agentic AI Platform",
-    "posted_at": "2026-12-22T21:09:44.688Z",
-    "source": "smartrecruiters",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 100,
-    "matched_skills": [
-      "python",
-      "java",
-      "sql",
-      "go",
-      "rest",
-      "api"
-    ],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "22818d64352f": {
@@ -5707,7 +5573,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b0ade4ef177c": {
@@ -5736,7 +5602,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "017563c29e52": {
@@ -5762,7 +5628,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8365e48a61ce": {
@@ -5792,7 +5658,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9aa3e49428d7": {
@@ -5822,7 +5688,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0e794ca9740b": {
@@ -5848,7 +5714,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f84056b9fd9a": {
@@ -5876,7 +5742,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "443c48a89564": {
@@ -5906,32 +5772,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "46b6e900b4a1": {
-    "company": "AECOM",
-    "title": "Office Engineer",
-    "location": "New York, NY, United Sta",
-    "url": "https://jobs.smartrecruiters.com/AECOM2/744000168611059",
-    "description": "Office Engineer",
-    "posted_at": "2026-12-22T20:24:19.723Z",
-    "source": "smartrecruiters",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 39,
-    "sponsor_cert": 100.0,
-    "match_score": 16,
-    "matched_skills": [
-      "rds"
-    ],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5d34cf766d30": {
@@ -5961,7 +5802,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f70e79d6a045": {
@@ -5987,7 +5828,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "add297eff8a4": {
@@ -6017,7 +5858,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "62c3d6db5c5e": {
@@ -6045,7 +5886,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "da9be2f94f35": {
@@ -6071,7 +5912,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "78327e71a255": {
@@ -6098,10 +5939,10 @@
       "rds",
       "claude"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1f75cace6f44": {
@@ -6128,10 +5969,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d895996d7c36": {
@@ -6155,10 +5996,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1977c2cff065": {
@@ -6183,10 +6024,10 @@
       "rag",
       "data pipeline"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c178485e69da": {
@@ -6211,19 +6052,19 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "656b14814d44": {
     "company": "SpaceX",
     "title": "Sr. RFIC Design Engineer (RFIC Engineering)",
     "location": "Irvine, CA  +2 more",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8997890002?gh_jid=8997890002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997898002?gh_jid=8997898002",
     "description": "<div class=\"content-intro\"><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. RFIC DESIGN ENGINEER (RFIC ENGINEERING)</strong></p> <div> <p>At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system \u2013 thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We\u2019ve only begun to scratch the surface of Starlink\u2019s potential global impact and are looking for best-in-class engineers to help maximize Starlink\u2019s utility for communities and businesses around the globe.&nbsp;</p> </div> <div> <p><span data-contrast=\"auto\">We are seeking a motivated, proactive, and intellectually curious RF/Analog IC engineer who will work alongside world-class cross-disciplinary teams (systems, firmware, architecture, design, validation, product engineering). In this role, you will be developing cutting-edge next-generation RFICs for deployment in space and ground infrastructures around the globe. These chips are enabling connectivity in places it has previously not been available, affordable or reliable. Join us to help</span>&nbsp;<span data-contrast=\"none\">deliver cutting-edge solutions that will expand the performance and capabilities of the Starlink network.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}\">&nbsp;</span></p> </div> <p><strong>RESPONSIBILITIES:</strong></p> <ul> <li>Design, simulate and model RF/analog/mixed-signal circuits and systems&nbsp;</li> <li>Derive specifications for the RFIC subsystems and circuits&nbsp;</li> <li>Develop Analog/Mixed-Signal/RF/microwave circuits in SiGe or CMOS processes&nbsp;</li> <li>Work with system architects, modem/DSP and ASIC engineers to partition functions between hardware and software domains&nbsp;</li> <li>Perform IC floor planning and layout&nbsp;</li> <li>Model package and external parasitic components&nbsp;</li> <li>Evaluate and characterize prototypes of the design&nbsp;</li> <li>Characterize and analyze full radio performance&nbsp;</li> <li>Assist in the development of automated test lab equipment for lab measurements&nbsp;</li> <li>Work with manufacturing engineers on production testing and qualification of the RFIC components and systems</li> </ul> <p><strong>BASIC QUALIFICATIONS:</strong></p> <ul> <li>Bachelor's degree in electrical engineering, computer engineering, or computer ",
-    "posted_at": "2026-12-22T21:14:32-05:00",
+    "posted_at": "2026-12-22T21:14:34-05:00",
     "source": "greenhouse",
     "yoe_min": 5,
     "yoe_max": null,
@@ -6238,10 +6079,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "76376a8fba6d": {
@@ -6267,10 +6108,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "dadfce578db1": {
@@ -6296,19 +6137,19 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "92761c7b18d7": {
     "company": "Intercom",
     "title": "Staff Forward Deployed Engineer",
     "location": "Chicago, Illinois  +2 more",
-    "url": "https://job-boards.greenhouse.io/intercom/jobs/8511092",
+    "url": "https://job-boards.greenhouse.io/intercom/jobs/8511095",
     "description": "<div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.</p> <p>Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we\u2019re building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn\u2019t a buzzword, it\u2019s a way of life. The world of work as we know it is changing, and we\u2019re looking for Trailblazers who are passionate about bettering business and the world through AI.</p> <p>Ready to level up your career at the company leading transformation in the agentic era?</p></div><h2>What's the opportunity?</h2> <p>As Fin becomes mission-critical for our most strategic customers, we\u2019re growing a team of Forward Deployed Engineers to help bridge the gap between customer needs and product innovation.</p> <p>As a Staff Forward Deployed Engineer, you\u2019ll work hands-on with strategic customers, partnering closely with our R&amp;D and Go-to-Market teams to design and deliver high-impact solutions. You\u2019ll go beyond implementation\u2014helping shape product direction, influence roadmap decisions and ensure Fin delivers real, measurable business outcomes in complex, real-world environments.</p> <p>If you\u2019re excited by ownership, creativity and solving ambiguous problems, and want to work at the frontier of applied AI while collaborating with Product, Engineering and Go-to-Market teams, this role offers a rare opportunity to combine technical excellence with real customer impact.</p> <h2>What will I be doing?</h2> <ul> <li>Drive adoption of Fin by helping customers unlock the power of our AI capabilities to automate and scale their support operations.</li> <li>Embed deeply with strategic customers to understand their business challenges and technical requirements, and provide the insight needed to achieve outstanding results with Fin.</li> <li>Work hands-on with customers\u2019 technical teams as a trusted technical expert, coding side-by-side to drive projects through to completion.</li> <li>Collaborate closely with Sales, Success and Product teams to ensure seamless customer experiences, successful project delivery and actionable product feedback.</li> <li>Contribute to the evolution of Forward Deployed Engineering by codifying best practices and sharing insights from customer engagements to help the team scale and grow.</li> </ul> <h2>What skills do I need?</h2> <ul> <li>A strong engineering background and experien",
-    "posted_at": "2026-12-23T04:09:38-05:00",
+    "posted_at": "2026-12-23T04:12:51-05:00",
     "source": "greenhouse",
     "yoe_min": null,
     "yoe_max": null,
@@ -6326,10 +6167,10 @@
       "rest",
       "api"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9331cb6cb729": {
@@ -6355,10 +6196,10 @@
       "gcp",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5570fdcccd14": {
@@ -6385,10 +6226,10 @@
       "aws",
       "s3"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2f93e030f113": {
@@ -6413,10 +6254,10 @@
       "rest",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d9ca1c4c2661": {
@@ -6443,10 +6284,10 @@
       "rds",
       "ci/cd"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e96d8ede7bbf": {
@@ -6472,10 +6313,10 @@
       "docker",
       "kubernetes"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b51e2a52ecdc": {
@@ -6500,10 +6341,10 @@
       "rds",
       "system design"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0f08d24599e9": {
@@ -6529,10 +6370,10 @@
       "rds",
       "agent"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "67d4e6d56e81": {
@@ -6559,10 +6400,10 @@
       "go",
       "rest"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6f9415d15a03": {
@@ -6588,10 +6429,10 @@
       "rds",
       "llm"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "37287f72816b": {
@@ -6617,7 +6458,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fba066c23679": {
@@ -6647,7 +6488,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "556874e5c992": {
@@ -6677,7 +6518,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2eb7c163e0fd": {
@@ -6707,7 +6548,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3cd993003fd1": {
@@ -6736,7 +6577,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e08848ea77e8": {
@@ -6764,7 +6605,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0b2b19012afe": {
@@ -6792,7 +6633,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "93ee3a646685": {
@@ -6820,7 +6661,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d0df60cac177": {
@@ -6847,7 +6688,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fd9e458a6d50": {
@@ -6877,7 +6718,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3f05cfaa99ce": {
@@ -6905,7 +6746,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1381d51f5790": {
@@ -6933,7 +6774,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e8c0566726ef": {
@@ -6961,7 +6802,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "51777436f949": {
@@ -6988,7 +6829,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7835c966d97b": {
@@ -7018,7 +6859,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5e5fac8c7e72": {
@@ -7048,7 +6889,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "09ef8da5ed19": {
@@ -7078,7 +6919,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "416bbc7f341f": {
@@ -7108,7 +6949,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1670e4ec834d": {
@@ -7138,7 +6979,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8a3beb524fbf": {
@@ -7168,7 +7009,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "205fcd7dbe03": {
@@ -7198,7 +7039,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2199323455ad": {
@@ -7228,7 +7069,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "94bf798bcead": {
@@ -7257,7 +7098,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7e9c404134d5": {
@@ -7285,7 +7126,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1c27a1c394f2": {
@@ -7315,7 +7156,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "80e5ce9a53e7": {
@@ -7344,7 +7185,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "265875c90d3b": {
@@ -7367,7 +7208,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4e9210251430": {
@@ -7394,7 +7235,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6b63417ec1c5": {
@@ -7419,7 +7260,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c547f4d14f1b": {
@@ -7449,7 +7290,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "91852331d596": {
@@ -7472,7 +7313,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "832fcf695f9f": {
@@ -7495,7 +7336,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "576a90bfe3ac": {
@@ -7525,7 +7366,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "243d1a15be03": {
@@ -7553,7 +7394,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f5332f236a1c": {
@@ -7583,7 +7424,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d568049df74f": {
@@ -7613,7 +7454,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "82e0706b786f": {
@@ -7636,7 +7477,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "96af9db47edc": {
@@ -7659,7 +7500,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d13405a6754f": {
@@ -7689,7 +7530,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "820f5e529e13": {
@@ -7715,7 +7556,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d55e7af6f0ec": {
@@ -7745,7 +7586,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0d3bd39923ef": {
@@ -7775,7 +7616,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8060735db067": {
@@ -7802,7 +7643,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "53db2206f627": {
@@ -7832,7 +7673,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6bb81c84ce7f": {
@@ -7862,7 +7703,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5ee5662ec6b5": {
@@ -7892,7 +7733,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7a182b461cb2": {
@@ -7922,7 +7763,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "33a8a9e6386b": {
@@ -7949,7 +7790,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "dc27d4560321": {
@@ -7979,7 +7820,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "02e54700cf2e": {
@@ -8009,7 +7850,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5e8cf1b9775b": {
@@ -8039,7 +7880,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a2c1c65365aa": {
@@ -8069,7 +7910,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4531ddb674e9": {
@@ -8096,7 +7937,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "53340c0accff": {
@@ -8126,7 +7967,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0d75e282286d": {
@@ -8153,7 +7994,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "139a6b204d05": {
@@ -8179,7 +8020,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "bca64f0baa49": {
@@ -8209,7 +8050,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "eeb0d0e91f5a": {
@@ -8239,7 +8080,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a0ce600a5edc": {
@@ -8267,7 +8108,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7bc2564eadb7": {
@@ -8297,7 +8138,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ab609969c95f": {
@@ -8327,7 +8168,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "604dc241b71f": {
@@ -8355,7 +8196,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "37639148be24": {
@@ -8384,7 +8225,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e0542f8c5433": {
@@ -8412,7 +8253,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a77ae127ddb0": {
@@ -8438,10 +8279,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1636239d5f03": {
@@ -8471,7 +8312,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "74fac2709c07": {
@@ -8501,7 +8342,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7ac80ce64130": {
@@ -8531,7 +8372,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c0ac8ad57abd": {
@@ -8561,7 +8402,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b2dce1707644": {
@@ -8591,7 +8432,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "424be60388f7": {
@@ -8621,7 +8462,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f32f4e31e993": {
@@ -8651,7 +8492,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "791e3ed86224": {
@@ -8681,7 +8522,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4bcfdebf4319": {
@@ -8690,7 +8531,7 @@
     "location": "New York NY",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-5--Senior-Manager--IC-_R1001206-2",
     "description": "Full-stack Engineer 5 (Senior Manager, IC)",
-    "posted_at": "2026-12-24",
+    "posted_at": "2026-12-23",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -8701,10 +8542,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "dad1c5092d42": {
@@ -8733,7 +8574,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8b788121889a": {
@@ -8760,10 +8601,10 @@
       "rds",
       "kubernetes"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a5f306d39d45": {
@@ -8793,7 +8634,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "46c7c17f51f7": {
@@ -8816,7 +8657,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4222bf7c91a6": {
@@ -8841,7 +8682,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b492e805ffba": {
@@ -8868,10 +8709,10 @@
       "llm",
       "mcp"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d406531871c8": {
@@ -8898,10 +8739,10 @@
       "gcp",
       "terraform"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7d0cece28db0": {
@@ -8925,10 +8766,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f61246cf5080": {
@@ -8953,10 +8794,10 @@
       "rag",
       "system design"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9d553085fba5": {
@@ -8983,10 +8824,10 @@
       "rag",
       "agent"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d8bd728ab126": {
@@ -9009,10 +8850,10 @@
       "rest",
       "aws"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "557928dda5ed": {
@@ -9039,10 +8880,10 @@
       "s3",
       "kubernetes"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "cbf0db15fac9": {
@@ -9069,10 +8910,10 @@
       "claude",
       "rag"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1430c4bf2a08": {
@@ -9102,7 +8943,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a5b4b9306544": {
@@ -9131,7 +8972,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5f5607694b90": {
@@ -9158,7 +8999,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "533909fc5083": {
@@ -9185,7 +9026,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9cd7bafb71c7": {
@@ -9215,7 +9056,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9f2dcede1da9": {
@@ -9238,7 +9079,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "42bb6fb83428": {
@@ -9266,7 +9107,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1deb7518e33d": {
@@ -9289,7 +9130,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8fd102a43261": {
@@ -9316,7 +9157,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "eebcfcf1809b": {
@@ -9343,7 +9184,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a12b15a23671": {
@@ -9370,7 +9211,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2ff7219ba264": {
@@ -9398,7 +9239,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "557f649bf7a8": {
@@ -9425,7 +9266,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "11cfa52390c6": {
@@ -9451,10 +9292,10 @@
       "rag",
       "etl"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a9a1415e359e": {
@@ -9483,7 +9324,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "89d6311e60cd": {
@@ -9510,7 +9351,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "85af1b997925": {
@@ -9537,7 +9378,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e46676d8de5c": {
@@ -9567,7 +9408,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "22bc3c4d6e05": {
@@ -9596,7 +9437,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "32d5658928d6": {
@@ -9626,7 +9467,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d2c6e26977be": {
@@ -9653,10 +9494,10 @@
       "aws",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "018c6429a0c6": {
@@ -9686,7 +9527,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4713112975dd": {
@@ -9716,7 +9557,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "335fe4b094a4": {
@@ -9744,7 +9585,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "32ae1e6d3d92": {
@@ -9773,7 +9614,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1eabbd192eb0": {
@@ -9801,7 +9642,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "057b6de1429e": {
@@ -9831,7 +9672,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e9548a612caf": {
@@ -9861,7 +9702,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7bbd7d98496f": {
@@ -9891,7 +9732,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "08b95cd40071": {
@@ -9919,7 +9760,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "31226d3893b0": {
@@ -9947,7 +9788,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "24af6c318df3": {
@@ -9977,7 +9818,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6d512cac8fbc": {
@@ -10007,7 +9848,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e12f3caea0f7": {
@@ -10037,209 +9878,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "5fe9ebd4e017": {
-    "company": "Aypa Power",
-    "title": "Sr. Performance Engineer",
-    "location": "United States",
-    "url": "https://job-boards.greenhouse.io/aypapower/jobs/5514425008",
-    "description": "<div class=\"content-intro\"><p><span class=\"TextRun SCXW136709154 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SpellingErrorV2Themed SCXW136709154 BCX0\">Aypa</span><span class=\"NormalTextRun SCXW136709154 BCX0\"> Power is a leading developer, owner, and operator of utility-scale energy storage and hybrid renewable projects that power our communities and cities. Our mission is to responsibly decarbonize the grid and make North American energy markets more affordable, sustainable, and efficient. </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW136709154 BCX0\">Aypa</span><span class=\"NormalTextRun SCXW136709154 BCX0\"> is well-capitalized and uniquely positioned to lean forward on projects with well-suited deal structures to meet our customers\u2019 needs. We have been at the forefront of energy storage development since our first energy storage project came online in 2018. As a leader in our industry, we have over 22 GW of utility-scale energy storage and hybrid renewable energy projects in development and 33 projects in operation or construction across North America.</span></span><span class=\"EOP SCXW136709154 BCX0\" data-ccp-props=\"{&quot;335559685&quot;:-20,&quot;335559737&quot;:-20}\">&nbsp;</span></p></div><p><span data-contrast=\"auto\"><span data-ccp-charstyle=\"normaltextrun\">Aypa Power</span></span><span data-contrast=\"auto\"><span data-ccp-charstyle=\"normaltextrun\"> is a leading developer, owner, and operator of utility-scale energy storage and hybrid renewable projects that power our communities and cities. Our mission is to responsibly decarbonize the grid and make North American energy markets more affordable, sustainable, and efficient. Aypa is well-capitalized and uniquely positioned to lean forward on projects with well-suited deal structures to meet our customers\u2019 needs. We have been at the forefront of energy storage development since our first energy storage project came online in 2018. As a leader in our industry, we now have over 22 GW of utility-scale energy storage and hybrid renewable energy projects in development and 33 projects in operation or construction across North America.</span><span data-ccp-charstyle=\"eop\"> </span></span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335557856&quot;:16777215,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <p><strong><span data-contrast=\"none\">Duties:&nbsp;</span></strong><span data-ccp-props=\"{&quot;335557856&quot;:16777215}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\uf0b7\" data-font=\"Symbol\" data-listid=\"2\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"none\">Exchange data via API and automate/process it using scripting;</span> </li> <li data-leveltext=\"\uf0b7\" data-font=\"Symbol\" data-listid=\"2\" data-aria-posinset=\"1\" data-aria-level=\"1\">Conduct data analytics for Energy Storage Systems (ESS) battery performance; </li> <li data-leveltext=\"\uf0b7\" data",
-    "posted_at": "2026-12-22T15:11:45-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 48,
-    "matched_skills": [
-      "python",
-      "sql",
-      "go",
-      "api",
-      "rds",
-      "rag"
-    ],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "b7403e9a71f5": {
-    "company": "Cognitiv",
-    "title": "ML Infrastructure Engineer, Feature Platform (AdTech)",
-    "location": "San Mateo",
-    "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567157009",
-    "description": "<div class=\"content-intro\"><div>Are you ready to revolutionize the advertising industry?&nbsp;</div> <div>&nbsp;</div> <div>At Cognitiv, we are not just another AdTech company\u2014we are industry trailblazers redefining media buying with our Deep Learning Advertising Platform. Since 2015, we have harnessed the power of cutting-edge deep learning technology and data science to transform how brands connect with their customers. Our mission? To bring intelligence to advertising and deliver unparalleled precision, relevance, and impact at scale.&nbsp;</div> <div>&nbsp;</div> <div>With our innovative platform, advertisers enjoy unprecedented flexibility\u2014whether it is activating Dynamic Deals through their preferred DSP, leveraging our managed service DSP, or utilizing our industry-first ContextGPT product. As a part of Cognitiv, you will be at the forefront of AI-driven advertising solutions, driving change and achieving remarkable growth in a rapidly evolving industry.</div> <div>&nbsp;</div> <div>Now, we\u2019re growing!</div></div><h3><strong>The Role</strong></h3> <p>Cognitiv's ad models make millions of real-time bidding decisions, and every one of them depends on the features behind it. In this role, you will build and run the feature pipelines and training data that power those models, working directly with our Science team on systems that affect campaign performance every day.</p> <p>This is a hands-on engineering role for someone early in their career who has already shipped production data or ML systems and wants more ownership, faster. You will work closely with the hiring manager and senior engineers, take on a growing piece of our feature and training infrastructure, and get direct exposure to how ML is built and run in a real-time ad tech environment.</p> <p>This position is based in San Mateo, CA, with a hybrid schedule of 3 days in office (Monday, Tuesday and Wednesday) and 2 days remote (Thursday and Friday).</p> <h3><strong>What You'll Do</strong></h3> <ul> <li><strong>Build and maintain feature pipelines:</strong> develop batch and real-time streaming pipelines, including point-in-time correct historical features, that feed our real-time bidding models.</li> <li><strong>Turn signals into features:</strong> partner with Modeling and Data Science to turn new data sources into production-ready features that improve CTR/CVR prediction.</li> <li><strong>Improve training pipelines:</strong> help speed up and scale our ad model training pipelines, and improve how efficiently they use compute.</li> <li><strong>Support embedding workflows:</strong> contribute to how we generate, store and serve contextual and user embeddings, including LLM-based representations.</li> <li><strong>Keep systems reliable:</strong> add monitoring, tests and CI/CD to the pipelines you own, and help keep them inside their SLAs.</li> </ul> <p><strong>Tech Stack:</strong> Python, Java, Kafka, Flink, Spark, PyTorch, Kubernetes, AWS</p> <h3><strong>Who You Are</strong></h3> <p>",
-    "posted_at": "2026-12-23T12:13:04-05:00",
-    "source": "greenhouse",
-    "yoe_min": 1,
-    "yoe_max": 3,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 80,
-    "matched_skills": [
-      "python",
-      "java",
-      "api",
-      "aws",
-      "rds",
-      "gcp"
-    ],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "2523050ed1c7": {
-    "company": "Cognitiv",
-    "title": "Software Engineer, ML Infrastructure (New Grad 2027)",
-    "location": "San Mateo",
-    "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
-    "description": "<div class=\"content-intro\"><div>Are you ready to revolutionize the advertising industry?&nbsp;</div> <div>&nbsp;</div> <div>At Cognitiv, we are not just another AdTech company\u2014we are industry trailblazers redefining media buying with our Deep Learning Advertising Platform. Since 2015, we have harnessed the power of cutting-edge deep learning technology and data science to transform how brands connect with their customers. Our mission? To bring intelligence to advertising and deliver unparalleled precision, relevance, and impact at scale.&nbsp;</div> <div>&nbsp;</div> <div>With our innovative platform, advertisers enjoy unprecedented flexibility\u2014whether it is activating Dynamic Deals through their preferred DSP, leveraging our managed service DSP, or utilizing our industry-first ContextGPT product. As a part of Cognitiv, you will be at the forefront of AI-driven advertising solutions, driving change and achieving remarkable growth in a rapidly evolving industry.</div> <div>&nbsp;</div> <div>Now, we\u2019re growing!</div></div><h3><strong>The Role</strong></h3> <p>Cognitiv's ad models make millions of real-time bidding decisions, and every one of them depends on the features behind it. As a new grad Machine Learning Engineer on our Features team, you will help build the feature pipelines and training data that power those models, working directly with our Science team from your first week.&nbsp;This role is for a recent or upcoming graduate with strong engineering fundamentals and a real interest in ML systems. You will work closely with the hiring manager, who will mentor you, ship code to production early, and take on more ownership as you grow.</p> <p>This position is based in San Mateo, CA, with a hybrid schedule of 3 days in office (Monday, Tuesday and Wednesday) and 2 days remote (Thursday and Friday).</p> <h3><strong>What You'll Do</strong></h3> <ul> <li><strong>Build feature pipelines:</strong> help develop and maintain batch and streaming pipelines that feed our real-time bidding models.</li> <li><strong>Work with Science:</strong> partner with Modeling and Data Science to turn new signals into features and test how they affect model performance.</li> <li><strong>Improve training workflows:</strong> help make our ad model training pipelines faster and more efficient.</li> <li><strong>Write production-quality code:</strong> write tested, well-structured code and learn our standards for monitoring, CI/CD and reliability.</li> <li><strong>Grow fast:</strong> learn how large-scale ML systems are designed and run, and take ownership of a pipeline or component within your first months.</li> </ul> <p><strong>Tech Stack:</strong> Python, Java, Kafka, Flink, Spark, PyTorch, Kubernetes, AWS</p> <h3><strong>Who You Are</strong></h3> <p><strong>Must haves:</strong></p> <ul> <li>A BS, MS or PhD in Computer Science, Computer Engineering or a related technical field, graduating between December 2026 and summer 2027 (or graduated within the last year).</li> <l",
-    "posted_at": "2026-12-23T12:30:14-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 92,
-    "matched_skills": [
-      "python",
-      "java",
-      "go",
-      "rest",
-      "api",
-      "aws"
-    ],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "97cbdacadacb": {
-    "company": "WhiteWater Midstream",
-    "title": "Asset Engineer",
-    "location": "Alice, TX  +6 more",
-    "url": "https://job-boards.greenhouse.io/whitewatermidstream/jobs/5333220007",
-    "description": "<p>The Asset Engineer provides critical technical and operational support for our WGS (Waha Gas Storage) assets near Pecos, Texas. This role is a blend of project management, regulatory compliance, and operational optimization. The role will focus on support of storage caverns\u2014from active gas storage and dehydration to the leaching and drilling of new salt cavern capacity\u2014while additionally providing engineering support for our Permian Basin gas transmission assets.</p> <p><strong>Job Responsibilities:</strong></p> <p>Storage Cavern Operations (WGS)</p> <ul> <li>Capital Project Support: Support Project Manager\u2019s overseeing projects involving cavern leaching, new well drilling, and topside facility expansions (Compression, TEG Dehydration).</li> <li>Capacity &amp; Planning: Develop gas storage capacity forecasts and conduct scenario planning to optimize cavern utilization and expansion timing.</li> <li>Integrity &amp; Compliance Support: Support regulatory audits and participate in well-control drills.</li> <li>Commercial Support: Serve as a technical point of contact for inventory verification, fuel use optimization, and troubleshooting abnormal operating conditions.</li> </ul> <p>Midland Basin Asset Support (Delaware Basin Residue, Whistler, Matterhorn)</p> <ul> <li>Operational Troubleshooting: Provide engineering oversight for operational issues and enhancements across the Permian Basin transmission assets.</li> <li>Hydraulic Modeling: Support monthly hydraulic reporting and analysis to identify bottlenecks or optimization opportunities.</li> <li>Continuous Improvement: Track recurring operational issues and standardize technical resolutions across different project teams based on field feedback.</li> <li>Ad Hoc Support: Provide rapid-response engineering data and analysis to field operations as required.</li> </ul> <p><strong>Qualifications &amp; Experience:</strong></p> <ul> <li>Education: B.S. in Petroleum, Mechanical, or Chemical Engineering.</li> <li>Experience: 2\u20133 years of experience in midstream, upstream, or storage operations.</li> <li>Storage Knowledge: Basic understanding of salt cavern leaching, gas storage mechanics, or high-pressure topside facilities (Compression/Dehydration) is a significant plus.</li> <li>Technical Skills: <ul> <li>Strong data analysis skills for inventory and capacity forecasting.</li> <li>Ability to interpret P&amp;IDs, wellbore diagrams, and facility plot plans.</li> <li>Familiarity with hydraulic simulation software (e.g., Synergi, ProMax).</li> </ul> </li> <li>Communication: Ability to bridge the gap between \"office\" engineering and \"field\" operations, translating complex data into actionable operational plans.</li> <li>Location &amp; Travel: Based in Austin or Midland/Pecos area with a willingness to travel to the Pecos assets (WGS) for site visits, project kick-offs, and operational support, estimated at 25-50%.</li> </ul> <p><strong>Benefits</strong>: This position is located in Austin, Texas and is an",
-    "posted_at": "2026-12-21T10:54:24-05:00",
-    "source": "greenhouse",
-    "yoe_min": 2,
-    "yoe_max": 3,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 16,
-    "matched_skills": [
-      "api",
-      "rag"
-    ],
-    "age_days": 6,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "4901f3a8f538": {
-    "company": "WhiteWater Midstream",
-    "title": "Project Engineer",
-    "location": "Houston, TX",
-    "url": "https://job-boards.greenhouse.io/whitewatermidstream/jobs/5330544007",
-    "description": "<p>Provide management of engineering, design and all technical aspects of the projects. Provide technical leadership and oversight to all operational, regulatory and project driven activities as assigned within the Business Unit, including gas and NGL pipelines, gas conditioning, compression and dehydration, fractionation, metering, and construction. Must have experience with CFR DOT Part 192 and ASME B31.8 - Gas Transmission and Distribution Piping Systems.</p> <p><strong>Job Responsibilities:</strong></p> <ul> <li>Leading Project Engineering support for proposals and projects, assisting with the development of Process Flow Diagrams (PFDs), Piping and Instrumentation Diagrams (P&amp;IDs), hydraulic analysis, equipment and line specifications, preparing and evaluating bid packages, and interacting with engineering, operation and fabrication disciplines</li> <li>Lead engineering and design activities of new pipeline systems and expansion of existing systems</li> <li>Provides technical support to all aspects of the project and acts as the primary point of contact with the engineering contractors</li> <li>Manage the Engineering Firm, EPC/EPC through project execution to ensure projects are completed on-time and within budget</li> <li>Provide technical oversight in all areas of natural gas pipelines and facilities projects</li> <li>Project scope and economic development</li> <li>Material / equipment sizing and specification</li> <li>Material selection / equipment procurement</li> <li>Responsible for designing, engineering, and managing high pressure gas system construction projects, including complex gas delivery system projects</li> <li>Basic project economic evaluation</li> <li>Cost estimating and generation of AFEs</li> <li>Development of project schedules</li> <li>Project / construction management</li> <li>Routine project report generation</li> </ul> <p><strong>Qualifications &amp; Experience: </strong></p> <ul> <li>Minimum 4-year accredited degree in Civil, Chemical, or Mechanical Engineering</li> <li>0-5 years of industry experience, background in natural gas distribution and transmission work preferred. We will train.</li> <li>Ability to manage engineering and design for multiple projects simultaneously</li> <li>Pipeline design and construction projects involving transmission and distribution of oil and natural gas</li> <li>Knowledge of common engineering practices and Industrial codes including ANSI B31.3 piping code, ASME Section VIII pressure vessel code and other related codes and standards of ANSI, ASME, ASTM, API, IEC, NACE, NEC and NFPA</li> <li>Knowledge of rotating equipment, measurement equipment, and piping interconnects in natural gas transmission facilities</li> <li>Knowledge of Natural Gas Pipeline Engineering and Construction codes and standards</li> </ul> <p><strong>Benefits</strong>: This position is a full-time, office-based position located in Houston, Texas. Selected candidate is eligible for employer matched 401(k), medica",
-    "posted_at": "2026-12-21T10:49:33-05:00",
-    "source": "greenhouse",
-    "yoe_min": 0,
-    "yoe_max": 5,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 16,
-    "matched_skills": [
-      "api",
-      "rds"
-    ],
-    "age_days": 6,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "72c4a986ed63": {
-    "company": "Instead",
-    "title": "DevOps and Security Engineer",
-    "location": "San Francisco",
-    "url": "https://job-boards.greenhouse.io/instead/jobs/8242293003",
-    "description": "<h2>About Instead</h2> <p>Instead is where tax work gets done. Our AI agent orchestrates the entirety of how work gets done in tax, from preparation and compliance to filing and advisory. It's a fundamentally new way of doing tax work, and it's why top 500 firms, Big Four teams, and enterprise corporate tax departments are choosing Instead.</p> <p>What makes us unique: we hold full government approvals with the IRS, 48 states, and all cities to e-file 1040, 1041, 1120, 1120S, and 1065, with 706, 709, 990, 5500, 2290, and PPT coming for tax year 2026. Instead is a full replacement for CCH Axcess, GoSystem, UltraTax, OneSource, CorpTax, Lacerte, ProConnect, Drake, and more. No other tax startup will be able to offer these capabilities for years as we are two to three years ahead of everyone else in government approvals. This lets us build product experiences that are simply unmatched in the market.</p> <p>Instead is backed by Conviction, IRIS (the largest tax software provider in the UK), Skylark, Aprio, CPA.com, and many of our partners and customers. Our team includes leaders from Intuit, Gusto, Zenefits, Thomson Reuters, Wolters Kluwer, PwC, BDO, RSM, and KPMG.</p> <h2>The Role</h2> <p>Tax firms trust us with their clients' most sensitive financial data. You'll make sure that trust is earned and provable.</p> <p>As our DevOps and Security Engineer, you'll own the infrastructure Instead runs on and the security and compliance program that the largest firms and corporate tax departments expect. You'll lead SOC 2, ISO 27001, ISO 42001 and GDPR work, keep our cloud platform fast and reliable through tax season peaks, and be the person enterprise security teams talk to when they review us. You'll work closely with our engineering leads in San Francisco and Bangalore.</p> <h2>What You'll Do</h2> <ul> <li>Own our AWS infrastructure (ECS/Fargate, RDS PostgreSQL, Docker) as code, with reliable CI/CD, monitoring and on-call</li> <li>Lead Instead through SOC 2 Type II, ISO 27001, ISO 42001 and GDPR, from gap assessment to audit, and keep us continuously compliant</li> <li>Build security into how we ship: access controls, secrets management, encryption, logging, vulnerability management and incident response</li> <li>Meet IRS e-file security and privacy requirements and the data-handling standards of our largest customers</li> <li>Answer security questionnaires and join customer security reviews alongside Sales</li> <li>Secure how we use AI models and agents, including data boundaries, vendor reviews and audit trails</li> <li>Plan capacity and cost so the platform stays fast when filing deadlines hit</li> <li>Automate the evidence collection and controls work that usually eats a compliance team's time</li> </ul> <h2>What You Bring</h2> <ul> <li>6+ years in DevOps, SRE or infrastructure, with at least 2 years owning security or compliance</li> <li>Deep experience with AWS and infrastructure as code (Terraform or similar)</li> <li>Hands-on experience taking a",
-    "posted_at": "2026-12-23T04:21:38-05:00",
-    "source": "greenhouse",
-    "yoe_min": 6,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 80,
-    "matched_skills": [
-      "sql",
-      "go",
-      "postgresql",
-      "postgres",
-      "aws",
-      "rds"
-    ],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "e43a7e90dfe5": {
-    "company": "Instead",
-    "title": "Senior Software Engineer",
-    "location": "San Francisco",
-    "url": "https://job-boards.greenhouse.io/instead/jobs/8241518003",
-    "description": "<h2>About Instead</h2> <p>Instead is where tax work gets done. Our AI agent orchestrates the entirety of how work gets done in tax, from preparation and compliance to filing and advisory. It's a fundamentally new way of doing tax work, and it's why top 500 firms, Big Four teams, and enterprise corporate tax departments are choosing Instead.</p> <p>What makes us unique: we hold full government approvals with the IRS, 48 states, and all cities to e-file 1040, 1041, 1120, 1120S, and 1065, with 706, 709, 990, 5500, 2290, and PPT coming for tax year 2026. Instead is a full replacement for CCH Axcess, GoSystem, UltraTax, OneSource, CorpTax, Lacerte, ProConnect, Drake, and more. No other tax startup will be able to offer these capabilities for years as we are two to three years ahead of everyone else in government approvals. This lets us build product experiences that are simply unmatched in the market.</p> <p>Instead is backed by Conviction, IRIS (the largest tax software provider in the UK), Skylark, Aprio, CPA.com, and many of our partners and customers. Our team includes leaders from Intuit, Gusto, Zenefits, Thomson Reuters, Wolters Kluwer, PwC, BDO, RSM, and KPMG.</p> <h2>The Role</h2> <p>You'll build the AI agent that tax professionals trust with real returns for real clients, and you'll set the bar for how we build it.</p> <p>As a Senior Software Engineer in San Francisco, you'll own major parts of our product end to end, from architecture to production. You'll work with LLMs and agents every day, both in what we ship and in how we ship it. You'll work side by side with our product and engineering leaders in San Francisco, and you'll help raise the bar for our engineering team in Bangalore through design reviews, code reviews and mentoring.</p> <p>Our stack: Vue, Nuxt, TypeScript and Tailwind CSS on the front end; Go, Docker on AWS ECS/Fargate and PostgreSQL on AWS RDS on the back end; and the latest models and AI coding tools across everything we do.</p> <h2>What You'll Do</h2> <ul> <li>Own large product areas end to end, from design and architecture through launch and iteration</li> <li>Build and improve the agent workflows that prepare, review and file tax returns</li> <li>Design the systems for production inference, evaluation and prompt engineering that keep our agent accurate</li> <li>Make architecture decisions that hold up through tax season peaks</li> <li>Work directly with customers and the product team to decide what to build next</li> <li>Lead design and code reviews, and mentor engineers in San Francisco and Bangalore</li> <li>Find and fix the hardest bugs across the full stack</li> <li>Build internal tools that make every team at Instead faster</li> </ul> <h2>What You Bring</h2> <ul> <li>6+ years of software development experience, including time as a senior or lead engineer on a live product</li> <li>Strong full-stack skills: web frameworks, backend systems and cloud infrastructure</li> <li>A track record of designing and shipping ",
-    "posted_at": "2026-12-22T07:20:01-05:00",
-    "source": "greenhouse",
-    "yoe_min": 6,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 92,
-    "matched_skills": [
-      "typescript",
-      "sql",
-      "go",
-      "postgresql",
-      "postgres",
-      "aws"
-    ],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5331b302a031": {
@@ -10248,29 +9887,6 @@
     "location": "USA Wilmington,  MA - HQ",
     "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Software-Engineer_R8838",
     "description": "Staff Software Engineer",
-    "posted_at": "2026-12-24",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 21,
-    "sponsor_cert": 100.0,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "a96f7eb189cc": {
-    "company": "Symbotic",
-    "title": "Staff Robotics Platform Software Engineer",
-    "location": "USA Wilmington,  MA - HQ",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Robotics-Software-Engineer_R8608",
-    "description": "Staff Robotics Platform Software Engineer",
     "posted_at": "2026-12-23",
     "source": "workday",
     "yoe_min": null,
@@ -10285,7 +9901,30 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "a96f7eb189cc": {
+    "company": "Symbotic",
+    "title": "Staff Robotics Platform Software Engineer",
+    "location": "USA Wilmington,  MA - HQ",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Robotics-Software-Engineer_R8608",
+    "description": "Staff Robotics Platform Software Engineer",
+    "posted_at": "2026-12-22",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 21,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 6,
+    "fresh": false,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "271b4e6a179b": {
@@ -10312,7 +9951,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9f441fd0ea37": {
@@ -10321,7 +9960,7 @@
     "location": "USA Remote & Travel",
     "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Remote--Travel/Staff-Implementation-Engineer_R8816",
     "description": "Staff Implementation Engineer",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -10332,33 +9971,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "eaa6548185d2": {
-    "company": "Iowa State University",
-    "title": "Software Developer I",
-    "location": "Ames, IA",
-    "url": "https://isu.wd1.myworkdayjobs.com/en-US/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
-    "description": "Software Developer I",
-    "posted_at": "2026-12-23",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 34,
-    "sponsor_cert": 55.9,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a47ed80cd8ee": {
@@ -10367,7 +9983,7 @@
     "location": "McLean, VA",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Manager--Full-Stack-Back-End-Engineer_R1007516-1",
     "description": "Senior Manager, Full-Stack-Back-End Engineer",
-    "posted_at": "2026-12-28",
+    "posted_at": "2026-12-27",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -10378,10 +9994,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ed6351b52bfa": {
@@ -10411,7 +10027,240 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "fbb2b76e4a80": {
+    "company": "Adobe",
+    "title": "Senior Software Development Engineer",
+    "location": "San Francisco",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470",
+    "description": "Senior Software Development Engineer",
+    "posted_at": "2026-12-21",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 134,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 7,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "0a652957d4bf": {
+    "company": "Workday",
+    "title": "Software Development Engineer",
+    "location": "USA, CA, Pleasanton",
+    "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/P4-Sr-Software-Development-Engineer_JR-0110776",
+    "description": "Software Development Engineer",
+    "posted_at": "2026-12-26",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 53,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 2,
+    "fresh": true,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "bdae095e4dcc": {
+    "company": "Workday",
+    "title": "Software Development Engineer - US Federal",
+    "location": "USA.VA.Reston",
+    "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USAVAReston/Software-Development-Engineer---US-Federal_JR-0111561",
+    "description": "Software Development Engineer - US Federal",
+    "posted_at": "2026-12-22",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 53,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 6,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "3189ef387ff0": {
+    "company": "Workday",
+    "title": "P4 Senior Software Development Engineer",
+    "location": "USA, CA, Pleasanton",
+    "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/P4-Senior-Software-Development-Engineer_JR-0112528",
+    "description": "P4 Senior Software Development Engineer",
+    "posted_at": "2026-12-21",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 53,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 7,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "d38f0534ad87": {
+    "company": "Nordstrom",
+    "title": "Senior Security Engineer, Agentic AI & Automation (Hybrid - Seattle, WA)",
+    "location": "Seattle, WA",
+    "url": "https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Seattle-WA/Senior-Security-Engineer--Agentic-AI---Automation--Hybrid---Seattle--WA-_R-900409-1",
+    "description": "Senior Security Engineer, Agentic AI & Automation (Hybrid - Seattle, WA)",
+    "posted_at": "2026-12-23",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 42,
+    "sponsor_cert": 95.2,
+    "match_score": 36,
+    "matched_skills": [
+      "agent",
+      "agentic"
+    ],
+    "age_days": 5,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "a802c79f73d3": {
+    "company": "Santander",
+    "title": "BI developer (Qlik/Power BI)",
+    "location": "Miami",
+    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Miami/BI-developer--Qlik-Power-BI-_Req1643799",
+    "description": "BI developer (Qlik/Power BI)",
+    "posted_at": "2026-12-23",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 12,
+    "sponsor_cert": 91.7,
+    "match_score": 8,
+    "matched_skills": [],
+    "age_days": 5,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "51fac7c8974a": {
+    "company": "ASML",
+    "title": "Senior OPC Field Applications Engineer",
+    "location": "Austin, TX, USA",
+    "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Austin-TX-USA/software-application-engineer_J-00355087-1",
+    "description": "Senior OPC Field Applications Engineer",
+    "posted_at": "2026-12-24",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 10,
+    "sponsor_cert": 100.0,
+    "match_score": 8,
+    "matched_skills": [],
+    "age_days": 4,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "df0fd69c2e89": {
+    "company": "ASML",
+    "title": "Production Engineer",
+    "location": "Wilton, CT, USA",
+    "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Production-Engineer_J-00362380",
+    "description": "Production Engineer",
+    "posted_at": "2026-12-21",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 10,
+    "sponsor_cert": 100.0,
+    "match_score": 8,
+    "matched_skills": [],
+    "age_days": 7,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "5971e26df2f9": {
+    "company": "Toyota",
+    "title": "Senior Software Engineer",
+    "location": "Plano, Texas",
+    "url": "https://toyota.wd503.myworkdayjobs.com/en-US/tmna/job/Plano-Texas/Software-Development-Engineer-II_10317157",
+    "description": "Senior Software Engineer",
+    "posted_at": "2026-12-22",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 63,
+    "sponsor_cert": 96.8,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 6,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "cd1f2b6b5b98": {
+    "company": "Toyota",
+    "title": "Software Engineer, Lead",
+    "location": "Plano, Texas",
+    "url": "https://toyota.wd503.myworkdayjobs.com/en-US/tmna/job/Plano-Texas/Software-Engineer--Lead_10332614",
+    "description": "Software Engineer, Lead",
+    "posted_at": "2026-12-23",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 63,
+    "sponsor_cert": 96.8,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 5,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
     "open": true
   }
 }
