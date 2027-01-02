@@ -19,7 +19,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-08-19",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true,
     "yoe_min": null,
     "yoe_max": null
@@ -46,7 +46,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-09-11",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "f83f985112b1": {
@@ -71,7 +71,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-09-14",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "828a5681e7ef": {
@@ -94,7 +94,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-09-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "81575e268768": {
@@ -119,7 +119,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-10-02",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "55c6f9e9b17d": {
@@ -144,7 +144,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-11-17",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "13ee8a5748f3": {
@@ -169,7 +169,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-11-23",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "fb6ebcc10173": {
@@ -194,7 +194,7 @@
     "age_days": null,
     "fresh": false,
     "first_seen": "2026-12-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7256d9b484cf": {
@@ -220,7 +220,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-07",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a327f664ec6c": {
@@ -250,7 +250,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-08",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "4e2b2b88b8d2": {
@@ -280,7 +280,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-18",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "5190daf117cb": {
@@ -307,7 +307,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "82e0706b786f": {
@@ -330,7 +330,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "96af9db47edc": {
@@ -353,7 +353,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c0ac8ad57abd": {
@@ -383,7 +383,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "46c7c17f51f7": {
@@ -406,7 +406,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d2c6e26977be": {
@@ -433,10 +433,10 @@
       "aws",
       "rag"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "1eabbd192eb0": {
@@ -464,7 +464,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7bbd7d98496f": {
@@ -494,7 +494,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e12f3caea0f7": {
@@ -524,7 +524,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a47ed80cd8ee": {
@@ -533,7 +533,7 @@
     "location": "McLean, VA",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Manager--Full-Stack-Back-End-Engineer_R1007516-1",
     "description": "Senior Manager, Full-Stack-Back-End Engineer",
-    "posted_at": "2026-12-28",
+    "posted_at": "2026-12-27",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -544,10 +544,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ed6351b52bfa": {
@@ -577,7 +577,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "0390350d9e1c": {
@@ -607,7 +607,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "16e099ab688c": {
@@ -636,7 +636,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "72801c4b53b9": {
@@ -665,7 +665,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "37e92870c0a1": {
@@ -695,7 +695,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "4c9290832e0f": {
@@ -725,7 +725,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "4b7f5169edf5": {
@@ -755,7 +755,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "043fd840a0d7": {
@@ -785,7 +785,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ab6efa63fa99": {
@@ -814,7 +814,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9a42a091e46b": {
@@ -843,7 +843,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e42de5f11498": {
@@ -870,7 +870,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "fb8487785b15": {
@@ -897,7 +897,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "cc504dfe3e74": {
@@ -924,7 +924,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "68c27d1b41cc": {
@@ -952,7 +952,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "33d05330f899": {
@@ -980,7 +980,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "1da72a6f8224": {
@@ -1010,7 +1010,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "1885b73598ed": {
@@ -1037,7 +1037,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "951006633095": {
@@ -1064,7 +1064,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d9850c776981": {
@@ -1092,7 +1092,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ac3427c9fb20": {
@@ -1122,7 +1122,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d13430e83f1b": {
@@ -1152,7 +1152,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "172575562933": {
@@ -1182,7 +1182,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d85ecdd62e45": {
@@ -1212,7 +1212,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "1a601f9fd9cd": {
@@ -1221,7 +1221,7 @@
     "location": "California, San Francisc",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1",
     "description": "Staff iOS Developer Experience Engineer - Slack",
-    "posted_at": "2026-12-29",
+    "posted_at": "2026-12-28",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -1232,10 +1232,10 @@
     "sponsor_cert": 85.3,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c8a515cae4a4": {
@@ -1244,7 +1244,7 @@
     "location": "California, San Francisc",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1",
     "description": "Sr. Staff Software Engineer, Client Backend - Slack",
-    "posted_at": "2026-12-29",
+    "posted_at": "2026-12-28",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -1255,10 +1255,10 @@
     "sponsor_cert": 85.3,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9843f918538e": {
@@ -1286,7 +1286,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "aee4dd7e3b5c": {
@@ -1313,7 +1313,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "6cf4c2b861cb": {
@@ -1339,7 +1339,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "799b21cecc1e": {
@@ -1348,7 +1348,7 @@
     "location": "New York NY",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Director--Full-Stack-Engineer---AML--Anti-Money-Laundering-_R1005391-1",
     "description": "Director, Full-Stack Engineer",
-    "posted_at": "2026-12-29",
+    "posted_at": "2026-12-28",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -1359,10 +1359,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "63a9756f6d32": {
@@ -1392,7 +1392,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c3b8e28f6b4e": {
@@ -1420,7 +1420,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "fd6c1d6a844b": {
@@ -1447,7 +1447,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "777dbe301485": {
@@ -1477,7 +1477,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a2869a07468f": {
@@ -1505,7 +1505,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "108b51a1e00a": {
@@ -1535,7 +1535,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ffaa8e1c7fd3": {
@@ -1565,7 +1565,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-28",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "24ff72d8f309": {
@@ -1591,7 +1591,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e13f5bc1a4da": {
@@ -1617,7 +1617,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "053c542c1259": {
@@ -1644,7 +1644,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "8566be4c8345": {
@@ -1674,7 +1674,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b4201874d6d8": {
@@ -1704,7 +1704,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7c5d107e03d1": {
@@ -1734,7 +1734,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9b5d7d13c5ed": {
@@ -1764,7 +1764,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a352800776d9": {
@@ -1794,7 +1794,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c4447ed09fae": {
@@ -1824,7 +1824,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "aacd0c05235d": {
@@ -1853,7 +1853,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "83d4925df67e": {
@@ -1883,7 +1883,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "08e4ac7101b2": {
@@ -1913,7 +1913,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "74cd6b35eb26": {
@@ -1940,7 +1940,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d910eb64c6c6": {
@@ -1967,10 +1967,10 @@
       "rag",
       "agent"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "390248a0ae81": {
@@ -1997,10 +1997,10 @@
       "agent",
       "agentic"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d6fe779fd537": {
@@ -2027,10 +2027,10 @@
       "node",
       "rest"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ef19bf4340eb": {
@@ -2060,7 +2060,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e569f28a1165": {
@@ -2083,7 +2083,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "524baf321223": {
@@ -2113,7 +2113,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "f4e0be54bdb4": {
@@ -2143,7 +2143,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d161f23e648d": {
@@ -2173,7 +2173,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "202487495580": {
@@ -2203,7 +2203,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "f412bc580fca": {
@@ -2233,7 +2233,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a4ba9ef42d1a": {
@@ -2263,7 +2263,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "6b838e277fbb": {
@@ -2293,7 +2293,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b3715e86c070": {
@@ -2322,7 +2322,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7ce7ed6b6e4e": {
@@ -2350,7 +2350,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "378435a54639": {
@@ -2378,7 +2378,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c14161d713ba": {
@@ -2408,7 +2408,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "6afadffc95d6": {
@@ -2433,16 +2433,16 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c5318db8ffa5": {
     "company": "SpaceX",
     "title": "Sr. Design Verification Engineer (Silicon Engineering)",
     "location": "Irvine, CA  +1 more",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8996173002?gh_jid=8996173002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996189002?gh_jid=8996189002",
     "description": "<div class=\"content-intro\"><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. ASIC DESIGN VERIFICATION ENGINEER (SILICON ENGINEERING)</strong></p> <div> <p>At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system \u2013 thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We\u2019ve only begun to scratch the surface of Starlink\u2019s potential global impact are looking for best-in-class engineers to help maximize Starlink\u2019s utility for communities and businesses around the globe.&nbsp;</p> <p>We are seeking a motivated, proactive, and intellectually curious engineer who will work alongside world-class cross-disciplinary teams (systems, firmware, architecture, design, validation, product engineering, ASIC implementation). In this role, you will be developing cutting-edge next-generation ASICs for deployment in space and ground infrastructures around the globe. These chips are enabling connectivity in places it has previously not been available, affordable or reliable. Your efforts will help deliver cutting-edge solutions that will expand the performance and capabilities of the Starlink network.&nbsp; &nbsp;</p> </div> <p><strong>RESPONSIBILITIES: </strong></p> <ul> <li>Responsible for digital ASIC verification at block and system level</li> <li>Write and review test plans, develop test harnesses and test sequences</li> <li>Responsible for test plan execution, running regressions, code and functional coverage closure</li> <li>Contribute towards pre-silicon verification, chip bring-up and post-silicon validation</li> <li>Be a hands-on self-starter who can execute the steps required to fully verify a complex digital designs</li> </ul> <p><strong>BASIC QUALIFICATIONS:</strong></p> <ul> <li>Bachelor\u2019s degree in electrical engineering or computer engineering</li> <li>5+ years of experience with design verification and test bench development</li> </ul> <p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p> <ul> <li>Advanced degree in electrical engineering or computer engineering</li> <li>Experience with verification methodologies such as UVM/OVM/VMM</li> <li>Strong object-oriented programming knowledge</li> <li>Strong problem-solving and coding skills</li> <li>Experience in constrained random verification</li> <li>Expertise in developing test plans, implementing coverage models, and analyzing results</li> <li>Experience with scripting langu",
-    "posted_at": "2026-12-29T12:47:33-05:00",
+    "posted_at": "2026-12-29T12:42:30-05:00",
     "source": "greenhouse",
     "yoe_min": 5,
     "yoe_max": null,
@@ -2461,7 +2461,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9525dadf252d": {
@@ -2491,7 +2491,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "031c3529d388": {
@@ -2516,7 +2516,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "8c78221da641": {
@@ -2541,7 +2541,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7d785f81949a": {
@@ -2569,7 +2569,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "f8012349176b": {
@@ -2598,7 +2598,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "af865f1d3b8a": {
@@ -2627,7 +2627,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e0d567882708": {
@@ -2657,7 +2657,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d595aaecf466": {
@@ -2687,7 +2687,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "957dba88bedc": {
@@ -2717,7 +2717,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "81190a803c9b": {
@@ -2744,7 +2744,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "210757f5dc81": {
@@ -2771,7 +2771,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "2e9245a62128": {
@@ -2801,7 +2801,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "896dce891ee7": {
@@ -2828,7 +2828,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "1d9f89f5ae80": {
@@ -2854,7 +2854,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9880e44781ea": {
@@ -2879,7 +2879,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c0e1c5cbd625": {
@@ -2905,7 +2905,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "8552d6ac9311": {
@@ -2935,7 +2935,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "00a42f8223a4": {
@@ -2965,7 +2965,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b38f5c2392f1": {
@@ -2995,7 +2995,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "774ffe4710fa": {
@@ -3021,7 +3021,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "0b3339487a9a": {
@@ -3048,7 +3048,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ec440f9c6da3": {
@@ -3078,7 +3078,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "3e030c037275": {
@@ -3108,7 +3108,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "93e5d1d3748f": {
@@ -3133,16 +3133,16 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "8f5a7ab08436": {
     "company": "SpaceX",
     "title": "Sr. Security Engineer, GRC Fintech & Financial Services",
     "location": "Austin, TX  +3 more",
-    "url": "https://boards.greenhouse.io/spacex/jobs/9001178002?gh_jid=9001178002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001181002?gh_jid=9001181002",
     "description": "<div class=\"content-intro\"><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SECURITY ENGINEER, GRC FINTECH &amp; FINANCIAL SERVICES</strong></p> <div>We are seeking a Senior Governance, Risk, and Compliance (GRC) Engineer focused on fintech and financial services regulation to help scale compliance for SpaceXSI and X Money. As we operate deeper in regulated financial environments, maintaining a robust, transparent, and technically sound GRC program is critical. You will architect the systems and processes that automate trust \u2014 a pragmatic operator who understands that GRC exists to enable the business, balancing rigorous standards with the velocity of a high-growth company. The ideal candidate brings hands-on fintech compliance experience (PCI DSS, NYDFS, FFIEC), fluency in data privacy frameworks (GDPR, CCPA), and GRC engineering skills: Compliance-as-Code, continuous evidence collection, and deep partnership with engineering so controls are designed into the platform rather than bolted on after the fact.</div> <p><strong>RESPONSIBILITIES:</strong></p> <ul> <li>Own and evolve financial services and payments compliance posture across PCI DSS, NYDFS (including 23 NYCRR 500), FFIEC guidance, and related banking/fintech regulatory expectations supporting X Money across relevant jurisdictions</li> <li>Build and maintain Compliance-as-Code capabilities \u2014 policy-as-code, automated control validation, continuous evidence collection, and monitoring integrated into CI/CD \u2014 so audit readiness scales with the business rather than depending on manual, point-in-time checks</li> <li>Operate and extend GRC platforms (e.g., Vanta) as the backbone for control mapping, evidence management, and continuous compliance; integrate with cloud, identity, logging, and engineering systems to reduce administrative bottlenecks</li> <li>Partner with Architects and Engineering Leads to bake compliance and privacy requirements; translate complex regulatory obligations into concrete technical implementations and auditor-ready narratives without slowing development</li> <li>Design, implement, and validate technical controls relevant to fintech environments (cardholder data environment scoping and segmentation, access control, logging, encryption, change management, vulnerability management) \u2014 not just document them</li> <li>Operate the cybersecurity and compliance risk register \u2014 identify, quantify, and track risks, distinguishing theoretical gaps from meaningful business and regulatory risk</li> <li>Lead risk assessments and compliance reviews for new products, payment flows, features, vendors, and architectural changes that affect the regulated attack surface</li> <li>Own and cultivate relationships with external audit",
-    "posted_at": "2026-12-29T19:48:38-05:00",
+    "posted_at": "2026-12-29T19:48:42-05:00",
     "source": "greenhouse",
     "yoe_min": 6,
     "yoe_max": null,
@@ -3163,7 +3163,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b41f398ab747": {
@@ -3193,7 +3193,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "58a804603e29": {
@@ -3220,7 +3220,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "30a4673aab1a": {
@@ -3247,10 +3247,10 @@
       "api",
       "aws"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9734329775ed": {
@@ -3276,7 +3276,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "25aee44ce164": {
@@ -3285,7 +3285,7 @@
     "location": "Minneapolis",
     "url": "https://ovative.wd12.myworkdayjobs.com/en-US/ovative/job/Minneapolis/AI-Engineer_JR100254",
     "description": "Sr. AI Engineer",
-    "posted_at": "2026-12-30",
+    "posted_at": "2026-12-29",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -3296,10 +3296,10 @@
     "sponsor_cert": 100.0,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ce679bac44c9": {
@@ -3308,7 +3308,7 @@
     "location": "Minneapolis",
     "url": "https://ovative.wd12.myworkdayjobs.com/en-US/ovative/job/Minneapolis/Lead-AI-Engineer_JR100346-1",
     "description": "Lead AI Engineer",
-    "posted_at": "2026-12-30",
+    "posted_at": "2026-12-29",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -3319,10 +3319,10 @@
     "sponsor_cert": 100.0,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "265568af1a62": {
@@ -3352,7 +3352,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "702bc4b5a3c0": {
@@ -3382,7 +3382,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "18c023069d97": {
@@ -3410,7 +3410,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "417ad0bcdc83": {
@@ -3437,10 +3437,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "31f4abd23b59": {
@@ -3470,7 +3470,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "50695d69330f": {
@@ -3496,7 +3496,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "24af6c318df3": {
@@ -3526,7 +3526,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "6d512cac8fbc": {
@@ -3556,7 +3556,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "007604c8ee2c": {
@@ -3585,7 +3585,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e07b4059d06e": {
@@ -3612,7 +3612,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a2abc5c24c65": {
@@ -3642,7 +3642,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "75021e14ea7e": {
@@ -3668,7 +3668,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c73999f8a773": {
@@ -3691,7 +3691,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "172141f3b178": {
@@ -3721,7 +3721,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a915984f2e56": {
@@ -3751,7 +3751,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7b75ed46b8b2": {
@@ -3781,7 +3781,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "3362e971d276": {
@@ -3807,7 +3807,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a1d74fb9af8b": {
@@ -3816,7 +3816,7 @@
     "location": "Georgia, Atlanta",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1",
     "description": "Senior Software Engineer, Data Ingestion",
-    "posted_at": "2026-12-31",
+    "posted_at": "2026-12-30",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -3827,10 +3827,10 @@
     "sponsor_cert": 85.3,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "640a270fa8fe": {
@@ -3839,7 +3839,7 @@
     "location": "California, San Francisc",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1",
     "description": "Senior Software Engineer, Data Infrastructure",
-    "posted_at": "2026-12-31",
+    "posted_at": "2026-12-30",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -3850,10 +3850,10 @@
     "sponsor_cert": 85.3,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ba13822775b9": {
@@ -3883,7 +3883,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ecbc077467e0": {
@@ -3913,7 +3913,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "6f8aeca97ddc": {
@@ -3941,7 +3941,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "4b1c099aca13": {
@@ -3970,7 +3970,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "76d6d0bef375": {
@@ -4000,7 +4000,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "23ba9b9d4a65": {
@@ -4030,7 +4030,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "384b5ba451e2": {
@@ -4058,7 +4058,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "fab2ad70dad0": {
@@ -4088,7 +4088,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b67614d6170e": {
@@ -4116,7 +4116,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "2ac7b79bd127": {
@@ -4146,7 +4146,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "24c670fad915": {
@@ -4176,7 +4176,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "0c426f5eae2b": {
@@ -4206,7 +4206,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "5b3004066386": {
@@ -4233,7 +4233,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "c34f9c937b5c": {
@@ -4261,7 +4261,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "2aca4534a9b1": {
@@ -4287,7 +4287,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "a481aaa35110": {
@@ -4313,7 +4313,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "957feb5e1091": {
@@ -4339,7 +4339,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "ccb5f10bd32a": {
@@ -4365,7 +4365,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9a3841e4b025": {
@@ -4395,7 +4395,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "0b7334c4b8b3": {
@@ -4425,7 +4425,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "609ae37a7dd0": {
@@ -4451,7 +4451,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b6eb8346f9b0": {
@@ -4479,7 +4479,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "99d369be7f8f": {
@@ -4508,7 +4508,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "00645d362758": {
@@ -4536,7 +4536,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "f6c96e25a787": {
@@ -4559,7 +4559,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "44adea0432d0": {
@@ -4589,7 +4589,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "69d1b51e0eda": {
@@ -4615,7 +4615,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b1115e74231a": {
@@ -4641,7 +4641,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "38cfd75aed8d": {
@@ -4671,7 +4671,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d9dfc66e1e2b": {
@@ -4697,7 +4697,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "5ca77887d1a1": {
@@ -4725,7 +4725,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "5646a152b40f": {
@@ -4755,7 +4755,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7eb985a7184f": {
@@ -4785,7 +4785,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "72f3dacf5169": {
@@ -4813,7 +4813,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "10bac8c6cfef": {
@@ -4843,7 +4843,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "8bdf98881398": {
@@ -4873,7 +4873,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d13f32c49eab": {
@@ -4901,7 +4901,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9f688e831091": {
@@ -4928,7 +4928,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "3f612d02d1ea": {
@@ -4958,7 +4958,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "22b7042d0646": {
@@ -4988,7 +4988,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9b747b17fc39": {
@@ -5018,7 +5018,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "924114d0b84c": {
@@ -5048,7 +5048,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "3f7dbd4b971b": {
@@ -5078,7 +5078,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "697b089781d6": {
@@ -5107,7 +5107,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "819faa4e5be2": {
@@ -5136,7 +5136,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "b7338f22ccc6": {
@@ -5163,7 +5163,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "5d39c947ac8c": {
@@ -5186,7 +5186,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e93fd3e9dc08": {
@@ -5215,7 +5215,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "6e22c419902f": {
@@ -5245,7 +5245,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "07b34acff650": {
@@ -5270,7 +5270,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "6b06e8a7059d": {
@@ -5299,16 +5299,16 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "303f758d707f": {
     "company": "Anaplan",
     "title": "Data & Analytics Senior Engineer",
     "location": "Minneapolis, United Stat  +1 more",
-    "url": "https://job-boards.greenhouse.io/anaplan/jobs/9000129002",
+    "url": "https://job-boards.greenhouse.io/anaplan/jobs/9004612002",
     "description": "<div class=\"content-intro\"><p>At Anaplan, we are a team of innovators focused on optimizing business decision-making through our leading AI-infused scenario planning and analysis platform so our customers can outpace their competition and the market.</p> <p>What unites Anaplanners across teams and geographies is our collective commitment to our customers\u2019 success and to our Winning Culture.</p> <p style=\"padding-left: 40px;\">Our customers rank among the who\u2019s who in the Fortune 50. Coca-Cola, LinkedIn, Adobe, LVMH and Bayer are just a few of the 2,400+ global companies who rely on our best-in-class platform.</p> <p style=\"padding-left: 40px;\"> Our Winning Culture is the engine that drives our teams of innovators. We champion diversity of thought and ideas, we behave like leaders regardless of title, we are committed to achieving ambitious goals, and we love celebrating<em> </em>our wins \u2013 big and small.</p> <p>Supported by operating principles of being strategy-led, <a href=\"https://www.anaplan.com/careers/\">values-</a>based and disciplined in execution, you\u2019ll be inspired, connected, developed and rewarded here. Everything that makes you unique is welcome; join us and let\u2019s build what\u2019s next - together!</p></div><div>We are seeking an experienced&nbsp;<strong>Data &amp; Analytics Senior Engineer</strong> to design, build, and deploy complex data models in <strong>Anaplan</strong>, manage data warehousing projects, and develop internal applications supporting our technology lifecycle, service delivery, and collaboration tools. In this role, you will integrate data from SaaS platforms (such as Salesforce, Greenhouse, Workday etc.) into Anaplan and Google BigQuery, while <strong>building and deploying autonomous AI agents</strong> that automate data workflows, surface insights, and interact with enterprise systems.</div> <div>&nbsp;</div> <div><strong>Your Impact</strong></div> <ul> <li><strong>Data Modeling &amp; Integration:</strong> Design, build, and deploy complex data models in Anaplan and manage end-to-end data warehousing initiatives. Integrate data from SaaS sources (Salesforce, Adobe Analytics, Workday, Splunk) into Anaplan and Google BigQuery.</li> <li><strong>AI Agent Development:</strong> Design, build, and deploy <strong>AI agents</strong> capable of multi-step reasoning, tool use (function calling), and interacting with internal APIs, BigQuery, and SaaS platforms to automate analytics and operational workflows.</li> <li><strong>Application Development &amp; Engineering Excellence:</strong> Build and deploy internal applications while maintaining high development standards\u2014creating technical designs, writing clean, self-sustaining code, and managing system configurations.</li> <li><strong>DataOps &amp; Infrastructure:</strong> Implement and maintain DataOps practices, managing data infrastructure as code (IaC) with Terraform and utilizing Git for version control and CI/CD workflows.</li> <li><strong>Performance &amp; ETL/ELT Architect",
-    "posted_at": "2026-12-31T16:36:11-05:00",
+    "posted_at": "2026-12-31T16:36:14-05:00",
     "source": "greenhouse",
     "yoe_min": 8,
     "yoe_max": null,
@@ -5329,7 +5329,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "024f479f92fc": {
@@ -5359,7 +5359,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "9ae7e2030270": {
@@ -5389,7 +5389,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d06739e2ad09": {
@@ -5419,16 +5419,16 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "de608288c54b": {
     "company": "EliseAI",
     "title": "Senior Software Engineer",
-    "location": "New York City",
-    "url": "https://jobs.ashbyhq.com/EliseAI/623e129d-500d-4ec9-99ec-a4798d76621f",
+    "location": "New York City  +1 more",
+    "url": "https://jobs.ashbyhq.com/EliseAI/8bd19ecf-fd1d-4218-8a28-9f78a8262779",
     "description": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone. - Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place. - Healthcare: We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork. With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission. Learn more about our Engineering, Product, and Research teams and how we build at EliseAI here https://eliseai.com/engineering. About The Role As a Software Engineer at EliseAI, you won't just write code; you'll build software that improves business operations and makes a real impact on people's lives. Instead of following a playbook, you\u2019ll be creating it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll work on a small team with other top Engineers, and you'll take on significant ownership, lead projects, and see your ideas come to life - you\u2019ll essentially operate like a small startup within a startup. Key Responsibilities - Build systems that enable autonomous buildings to operate and communicate intelligently - Work directly with our customers to develop and own new product features end-to-end from design to deployment - Improve the scalability and reliability of our core infrastructure - Propose and implement meaningful improvements to our architecture and design patterns - Collaborate with product and design to turn AI capabilities into user-facing experiences - Continuously ship new features and improvements in an environment deploying 100+ times per day - Apply engineering best practices in testing, observability, and continuous integration - Balance speed and quality while iterating quickly on production systems Requirements - Startup mindset with a strong sense of ownership, urgency, and pragmatism in building and shipping software - Ability to solve complex problems independently with minimal guidance - Bias for action \u2014 you move quickly from idea to implementation. - Solid understanding of system design and scalable architecture principles. - 1+ years of experience in Java, C#, Go, or Python - Willingness to work in person at our office 5 days a week Nice to haves include - Understanding of micro",
-    "posted_at": "2027-01-01T17:37:00.728+00:00",
+    "posted_at": "2027-01-02T01:48:49.097+00:00",
     "source": "ashby",
     "yoe_min": 1,
     "yoe_max": null,
@@ -5449,161 +5449,13 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "069a01109826": {
-    "company": "Zscaler",
-    "title": "Principal Software Engineer \u2013 Telemetry & Distributed Systems",
-    "location": "Santa Clara, California,",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324366007",
-    "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.</p> <p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role&nbsp;</strong></p> <p>We are seeking a Principal Software Engineer \u2013 Telemetry &amp; Distributed Systems to join our Platform Intelligence team in Santa Clara, CA in a hybrid capacity. Reporting to the Senior Director, Software Engineering, you will drive the architectural vision and development of next-generation platform intelligence capabilities. In this role, you will transform large-scale telemetry from endpoints, networks, security services, applications, and cloud infrastructure into actionable insights, automated recommendations, and intelligent remediation capabilities. Operating at the intersection of distributed systems, networking, data science, and artificial intelligence, this senior individual contributor role carries significant technical ownership, architectural influence, and cross-functional leadership to solve complex customer challenges across digital experience, operational health, security posture, and platform optimization.</p> <p><strong>What You'll Do</strong></p> <ul> <li>Architect, design, and implement scalable intelligence systems that process and analyze telemetry from millions of devices, users, applications, and network infrastructure components</li> <li>Develop algorithms and analytical models for anomaly detection, event correlation, root cause analysis, health scoring, and actionable recommendations</li> <li>Apply deep networking and systems expertise to solve complex performance, connectivity, reliability, and security challenges across the Zero Trust platform</li> <li>Leverage machine learning, statistical analysis, and emerging AI technologies to advance automated troubleshooting, predictive insights, and intelligent remediation</li> <li>Drive technical excellence and architectural direction across engineering teams while mentoring more junior engineers through hands-on design, prot",
-    "posted_at": "2026-12-28T12:48:58-05:00",
-    "source": "greenhouse",
-    "yoe_min": 12,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 24,
-    "sponsor_cert": 100.0,
-    "match_score": 100,
-    "matched_skills": [
-      "python",
-      "java",
-      "go",
-      "api",
-      "aws",
-      "rds"
-    ],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "bf80cc931356": {
-    "company": "Zscaler",
-    "title": "Sr. Staff Software Development Engineer",
-    "location": "Santa Clara, California,",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5339180007",
-    "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.</p> <p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><span style=\"font-size: 12pt;\"><strong>Role</strong></span></p> <p><span style=\"font-size: 12pt;\">We are looking for a Senior Staff Software Development Engineer to join our team. This is a Hybrid role for Santa Clara CA, reporting to the Senior Director, Software Development Engineering in the Customer/Cloud Reliability Software Engineering department. Our Engineering team built the world's largest cloud security platform from the ground up, and we keep building. With more than 100 patents and big plans for enhancing services and increasing our global footprint, the team has made us and our multitenant architecture today's cloud security leader, with more than 15 million users in 185 countries. Bring your vision and passion to our team of cloud architects, software engineers, security experts, and more who are enabling organizations worldwide to harness speed and agility with a cloud-first strategy.</span></p> <p><span style=\"font-size: 12pt;\"><strong>What you\u2019ll do (Role Expectations)</strong></span></p> <ul> <li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Lead and scale the engineering team responsible for performing deep troubleshooting across OS, networking, and distributed systems while codifying learnings into standardized diagnostics and automation for the Zero Trust Branch platform</span></li> <li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Champion the development of AI-based solutions and supportability tools focusing on internal detection and reduction of triaging time</span></li> <li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Partner with cross-functional product and engineering teams to drive reliable, scalable cloud security solutions for global customers</span></li> </ul> <p><span style=\"font-size: 12pt;\"><strong>Who You Are (Success Profile)</strong></span></p> <ul> <li style=\"fon",
-    "posted_at": "2026-12-29T16:27:33-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 24,
-    "sponsor_cert": 100.0,
-    "match_score": 92,
-    "matched_skills": [
-      "python",
-      "go",
-      "rest",
-      "aws",
-      "rds",
-      "llm"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "cbb01fcd2634": {
-    "company": "Zscaler",
-    "title": "Sr. Staff Software Development Engineer - API & Cloud Platform ",
-    "location": "Santa Clara, California,",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324362007",
-    "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.</p> <p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong><br>We are looking for a Senior Staff Software Development Engineer, API &amp; Cloud Platform to join our team. This is a Hybrid (3 days a week, Santa Clara office) role, reporting to the Sr Director Software Development in the API Platform, Shared Services department. As a member of the API platform engineering team, you will be charged with designing, building, scaling, and supporting API platform features that power the API, automation, and agentic operations experiences for thousands of customers across billions of requests at Zscaler. You will bring your unique experience and insights to build platform features that not only benefit our customers directly but also empower internal engineering teams to easily integrate and deploy API and agentic solutions at Zscaler through our API platform at scale. You will leverage your operational skills and experience to ensure our platform meets the high standards of scale and resiliency that our customers expect of Zscaler across commercial, sovereign, and US federal (Fedramp) environments. Additionally, you will use your experience building modern Restful APIs to help drive API standardization across Zscaler to power our family of SDKs and agentic-based operations.</p> <p><strong>What you\u2019ll do (Role Expectations)</strong></p> <ul> <li>Design, build, and operate mission-critical API platform features that power customer UX, automation, and agentic workflows at Zscaler</li> <li>Design, build, and support API contract definition and the automations that drive customer language and IaC SDK generation</li> <li>Own what you ship: build and release pipelines, GitOps deployments, observability, and on-call and incident response for commercial, sovereign, and federal environments</li> <li>Set technical direction by leading design reviews, mentoring engineers, and raising the ",
-    "posted_at": "2026-12-31T12:54:41-05:00",
-    "source": "greenhouse",
-    "yoe_min": 10,
-    "yoe_max": null,
-    "opt_friendly": false,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 24,
-    "sponsor_cert": 100.0,
-    "match_score": 100,
-    "matched_skills": [
-      "java",
-      "go",
-      "rest",
-      "api",
-      "aws",
-      "rds"
-    ],
-    "age_days": 1,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "e6c4f268f9e1": {
-    "company": "Zscaler",
-    "title": "Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)",
-    "location": "Santa Clara, California,",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239544007",
-    "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.</p> <p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p class=\"p1\"><strong>Role</strong></p> <p class=\"p1\">We are looking for a Sr. Staff Software Development Engineer to join our Zero Trust Exchange department in a hybrid role (3 days/week in our Santa Clara office), reporting to the Senior Manager, Software Engineering. In this role, you will design and build highly scalable backend microservices, event-driven pipelines, and high-performance database architectures that keep our products fast and reliable. You will also lead technical direction and cross-team execution, collaborating closely with multiple groups to deliver high-quality results on tight timelines.</p> <p class=\"p1\"><strong>What You\u2019ll Do (Role Expectations)</strong></p> <ul class=\"ul1\"> <li class=\"li1\">Architect and deliver scalable microservices on EKS (GoLang): design, build, and operate production services that meet uptime, latency, and scale goals</li> <li class=\"li1\">Build event-driven pipelines with Kafka and MQTT: implement asynchronous workflows that are resilient, observable, and easy to evolve as product needs change</li> <li class=\"li1\">Design high-performance data models and access patterns: optimize ingest and querying across RDS MySQL, Neo4J, and ElasticSearch for correctness, speed, and cost efficiency</li> <li class=\"li1\">Harden production readiness and operational excellence: establish monitoring, alerting, tracing, and on-call standards; drive root-cause fixes and reliability improvements</li> <li class=\"li1\">Lead cross-team delivery and technical direction: align stakeholders, break down complex work, and execute quickly while maintaining a high bar for quality and security</li> </ul> <p class=\"p1\"><strong>Who You Are (Success Profile)</strong></p> <ul class=\"ul1\"> <li class=\"li1\">You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing am",
-    "posted_at": "2026-12-29T16:32:21-05:00",
-    "source": "greenhouse",
-    "yoe_min": 10,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 24,
-    "sponsor_cert": 100.0,
-    "match_score": 92,
-    "matched_skills": [
-      "sql",
-      "go",
-      "golang",
-      "mysql",
-      "aws",
-      "rds"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "2f18c792436a": {
-    "company": "Sila Nanotechnologies",
-    "title": "Staff R&D Engineer, Slurry & Coating",
-    "location": "Alameda, CA",
-    "url": "https://job-boards.greenhouse.io/silananotechnologies/jobs/8250382",
-    "description": "<div class=\"content-intro\"><h2><strong>About Us</strong></h2> <p>We are Sila, a next-generation battery materials company. Our mission is to power the world\u2019s transition to clean energy. To create this future, our team is building a better lithium-ion battery from the inside out today. We engineer and manufacture ground-breaking battery materials that significantly increase the energy density of batteries, while reducing their size and weight. The result? Smaller more powerful batteries that can unlock innovation in consumer devices and accelerate the mass adoption of electric cars to eliminate our dependence on fossil fuels. We're tackling one of the biggest challenges of our time every day, and together we're redefining what's possible. Are you ready to be a part of a team committed to changing the world?</p></div><p><strong>Who You Are</strong></p> <p>As a Cell Development Engineer on the Slurry &amp; Coating team, you\u2019ll be an integral part of the team working to usher in the next generation batteries for Automotive applications. You are curious, enjoy fast-paced learning with multiple projects, are hands-on in the laboratory, and are data-driven. You\u2019ve worked on the different components (anode, cathode, separator, electrolyte, foils) of the lithium-ion battery chemistries through your experience in the industry, and are looking to bring your cell design expertise to help design test platforms for the innovation of cell components. You can effectively prioritize your work to meet program objectives, and you\u2019ll work across technical teams and consult with business partners to design experiments, analyze data, and create robust plans to meet our goals and support our internal R&amp;D programs, customer programs, and joint development partnerships.&nbsp;</p> <p>&nbsp;</p> <p><strong>Responsibilities and Duties&nbsp;&nbsp;</strong></p> <ul> <li>Design and develop battery cell test platforms for internal R&amp;D programs, assay control, customer programs, and joint development partnerships</li> <li>Define boundaries / limitations of the test platform and execute hand off to Operations&nbsp;</li> <li>Perform cell designs for Automotive joint development partnerships by facilitating technical meetings, delivering data packages within established timelines, and executing experiments aligned with project goals</li> <li>Develop and execute comprehensive experiments in small and prototype full cells, covering a broad range of technical areas including slurry &amp; coating, electrolyte optimization for anode and cathode, cell design and integration, and electrochemical test methods&nbsp;</li> <li>Perform thorough failure analysis in small pouch full and prototype cells to identify root causes.&nbsp;</li> <li>Apply advanced data analysis, statistical methods, and modeling techniques to interpret test results, predict performance, and inform design iterations&nbsp;</li> <li>Effectively communicate ideas, plans, and results to internal stakeholders and sup",
-    "posted_at": "2026-12-31T20:05:55-05:00",
-    "source": "greenhouse",
-    "yoe_min": 2,
-    "yoe_max": 4,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 32,
-    "matched_skills": [
-      "python",
-      "go",
-      "node",
-      "rds"
-    ],
-    "age_days": 1,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "4f457994cbbf": {
     "company": "EliseAI",
     "title": "Staff Software Engineer",
-    "location": "New York City",
+    "location": "New York City  +1 more",
     "url": "https://jobs.ashbyhq.com/EliseAI/d7b600c2-bea7-4d7f-b352-d7f7808939c5",
     "description": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone. - Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place. - Healthcare: We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork. With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission. Learn more about our Engineering, Product, and Research teams and how we build at EliseAI here https://eliseai.com/engineering. About the role As a Staff Software Engineer at EliseAI, you won't just write code; you'll build software that improves business operations and makes a real impact on people's lives. Instead of following a playbook, you\u2019ll be creating it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll work on a small team with other top Engineers, and you'll take on significant ownership, lead projects, and see your ideas come to life - you\u2019ll essentially operate like a small startup within a startup. Key Responsibilities - Build systems that enable autonomous buildings to operate and communicate intelligently - Work directly with our customers to develop and own new product features end-to-end from design to deployment - Improve the scalability and reliability of our core infrastructure - Propose and implement meaningful improvements to our architecture and design patterns - Collaborate with product and design to turn AI capabilities into user-facing experiences - Continuously ship new features and improvements in an environment deploying 100+ times per day - Apply engineering best practices in testing, observability, and continuous integration - Balance speed and quality while iterating quickly on production systems Requirements - Experience leading the design, delivery, and long-term ownership of multiple production-grade products - Startup mindset with a strong sense of ownership, urgency, and pragmatism in building and shipping software - Ability to solve complex problems independently with minimal guidance - Bias for action \u2014 you move quickly from idea to implementation. - Solid understanding of system design and scalable architecture principles. - 6+ years of coding experience - Willingness t",
     "posted_at": "2027-01-02T01:40:45.573+00:00",
@@ -5627,7 +5479,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "fb88b44c520e": {
@@ -5657,7 +5509,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "bb9b8dbcdaeb": {
@@ -5687,7 +5539,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e65041ba0f59": {
@@ -5717,7 +5569,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "e437af10cd2f": {
@@ -5747,7 +5599,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "d67aa31b3512": {
@@ -5777,7 +5629,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "7c7eb54a38aa": {
@@ -5807,7 +5659,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "de441946660e": {
@@ -5837,7 +5689,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
   "136f2a5560ab": {
@@ -5867,483 +5719,183 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "open": true
   },
-  "ece6beb71645": {
-    "company": "HeartFlow",
-    "title": "Senior Detection and Response Engineer ",
-    "location": "San Francisco, Californi",
-    "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6304949004",
-    "description": "<div class=\"content-intro\"><p>Heartflow is a medical technology company advancing the diagnosis and management of coronary artery disease, the #1 cause of death worldwide, using cutting-edge technology. The flagship product\u2014an AI-driven, non-invasive cardiac test supported by the ACC/AHA Chest Pain Guidelines called the Heartflow FFR<sub>CT&nbsp;</sub>Analysis\u2014provides a color-coded, 3D model of a patient\u2019s coronary arteries indicating the impact blockages have on blood flow to the heart. Heartflow is the first AI-driven non-invasive integrated heart care solution across the CCTA pathway that helps clinicians identify stenoses in the coronary arteries (RoadMap\u2122Analysis), assess coronary blood flow (FFR<sub>CT&nbsp;</sub>Analysis), and characterize and quantify coronary atherosclerosis (Plaque Analysis).&nbsp;Our pipeline of products is growing and so is our team; join us in helping to revolutionize precision heartcare.</p> <p>Heartflow is a publicly traded company (HTFL) that has received international recognition for exceptional strides in healthcare innovation, is supported by medical societies around the world, cleared for use in the US, UK, Europe, Japan and Canada, and has been used for more than 750,000 patients worldwide.&nbsp;&nbsp;</p></div><p>We are hiring a Senior Detection and Response Engineer to own detections, responses, and their supporting infrastructure. In this role, you will manage our SIEM, curating log sources to enrich alerts with critical context and tuning signals for investigation. You will also build repeatable, automated response workflows to streamline alert handling and address visibility gaps to improve detection and incident response. Throughout, you will identify and build tooling to make every stage of the process more effective.</p> <p>The most important part of this role is automating as much as possible: if an alert comes in about a compromised endpoint, how much of the response can be triggered automatically and reverted if it ends up being a false positive? You might not know the answer right now, but you\u2019re interested in finding out.</p> <h3><strong>What you will do</strong></h3> <ul> <li><strong>Select &amp; Migrate SIEM / Security Data Lake:</strong> Help select our future SIEM or security data lake tool and lead the migration off Panther.</li> <li><strong>Own SIEM Platform &amp; Data Pipeline Infrastructure:</strong> Own the SIEM platform itself, ensuring correct data ingestion from the right log sources and proper alert delivery, while partnering with the Detection Analyst who owns rule authoring and tuning.</li> <li><strong>Integrate &amp; Govern an AI SOC Agent:</strong> Deploy, tune, and set operational guardrails for an AI SOC agent to automate alert enrichment and initial triage\u2014partnering closely with our Detection Analyst, who owns rule authoring and day-to-day alert triage.</li> <li><strong>Build Automated Response Workflows:</strong> Design and code repeatable, deterministic response playbooks ",
-    "posted_at": "2026-12-30T00:51:03-05:00",
-    "source": "greenhouse",
-    "yoe_min": 5,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 80,
-    "matched_skills": [
-      "python",
-      "go",
-      "rest",
-      "aws",
-      "gcp",
-      "kubernetes"
-    ],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "60f2762b3213": {
-    "company": "Parallel Systems",
-    "title": "Software Engineer II, Real-Time Systems (Rust/C++) ",
-    "location": "Los Angeles, CA",
-    "url": "https://boards.greenhouse.io/parallel/jobs/5338688007?gh_jid=5338688007",
-    "description": "<div class=\"content-intro\"><p>Parallel Systems is pioneering autonomous battery-electric rail vehicles designed to transform freight transportation by shifting portions of the $900 billion U.S. trucking industry onto rail. Our innovative technology offers cleaner, safer, and more efficient logistics solutions. Join our dynamic team and help shape a smarter, greener future for global freight.</p></div><p><strong>Software Engineer II, Real-Time Systems (Rust/C++)&nbsp;</strong></p> <p>Parallel Systems is seeking a software engineer to build the real-time Rust software that runs on our autonomous, battery-electric rail vehicles. You\u2019ll join the Perception team and work on the systems that move camera and lidar data through the vehicle's ML models and stream live video, then prove it all works on hardware-in-the-loop (HITL) test stands before it reaches the track.&nbsp;</p> <p>This is a hands-on generalist role. You\u2019ll work side by side with the engineer who leads this software today, share ownership of it, and go where the need is greatest. You'll work across the stack on embedded Linux and NVIDIA compute, from sensor interfaces and video pipelines to networking, data logging, and model deployment. You'll partner closely with perception, embedded platform, and test engineers to integrate new sensors, validate releases on HITL test stands, and debug issues on the vehicle. If you have strong real-time systems experience, learn unfamiliar systems quickly, and like seeing your code run on a real vehicle, we\u2019d love to work with you.&nbsp;</p> <p><strong><span data-contrast=\"auto\">Responsibilities:</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <ul> <li>Design, write, and maintain real-time Rust applications that run on the vehicle, from first prototype through production.&nbsp;</li> <li>Build and improve the live video pipeline, including capture, encoding, transport, and recovery when the network degrades.&nbsp;</li> <li>Integrate cameras, lidars, and other sensors into the perception application, with reliable ingest, time synchronization, and data logging.&nbsp;</li> <li>Integrate and optimize ML inference in the real-time perception pipeline, delivering synchronized sensor data to detection and fusion software.&nbsp;</li> <li>Develop and run HITL tests, including soak tests, simulated network conditions, and failure injection, and turn field issues into repeatable tests.&nbsp;</li> <li>Find and fix problems across application code, networking, and hardware using logs, telemetry, and recorded data.&nbsp;</li> <li>Support vehicle testing and software rollouts, and pick up work across perception, vehicle software, and test infrastructure.&nbsp;</li> </ul> <p><strong><span data-contrast=\"auto\">What Success Looks Like in your First Few Months:</span></strong></p> <ul> <li>After 30 Days: You can build, deploy, and debug the perception application on a HITL stand. You understand how data moves from sensor to operator, and you\u2019ve shipped your fir",
-    "posted_at": "2026-12-28T13:01:27-05:00",
-    "source": "greenhouse",
-    "yoe_min": 2,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 36,
-    "matched_skills": [
-      "go",
-      "rest",
-      "aws"
-    ],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "16c0aa0e5008": {
-    "company": "Echodyne",
-    "title": "Principal Application Test Engineer",
-    "location": "Kirkland, WA \u2013 Hybrid",
-    "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4739207006",
-    "description": "<div class=\"content-intro\"><hr> <h3>Radar Reinvented.</h3> <blockquote> <p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA\u00ae technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you\u2019ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p> </blockquote> <hr></div><h4>Echodyne is seeking a Principal Application Test Engineer to lead the technical design and execution of application testing for our radar products, covering web applications, APIs, backend services, and workflows that span radar hardware and cloud services. In this hands-on individual contributor role, you\u2019ll report to the Sr. Software Engineering Manager, Application Test, and help engineering teams make release decisions based on clear, reproducible evidence.</h4> <h3><strong><span style=\"color: rgb(0, 92, 185);\" data-darkreader-inline-color=\"\">WHO YOU ARE</span></strong></h3> <p>You provide technical direction across projects and stay hands-on with test design, automation, and debugging. You know where automation will provide lasting value and where manual or exploratory testing will uncover risks. You mentor engineers and work across teams to resolve issues that span the user interface, backend services, firmware, and radar hardware.</p> <h3 style=\"line-height: normal;\"><span style=\"color: #005cb9;\" data-darkreader-inline-color=\"\"><strong>RESPONSIBILITIES</strong></span></h3> <ul> <li>Set technical direction for application testing across projects. Mentor test engineers through test design and automation reviews, and establish practices that teams can use across products.</li> <li>Translate the software test roadmap, product requirements, architecture, and failure risks into test plans with measurable coverage goals, acceptance criteria, and release criteria.</li> <li>Design and execute feature-level, integration, and end-to-end tests for web applications, APIs, and backend services. Use automated, manual, and exploratory testing to uncover edge cases and failure modes. Verify data integrity, delivery timing, and recovery after interruptions across radar hardware and cloud services.</li> <li>Design and maintain shared test environments, test data, and automated UI and API regression suites. Integrate those suites into CI/CD pipelines so teams get reliable, repeatable feedback.</li> <li>Partner with Software Development, Product, Firmware, Syste",
-    "posted_at": "2026-12-29T19:39:32-05:00",
-    "source": "greenhouse",
-    "yoe_min": 10,
-    "yoe_max": null,
-    "opt_friendly": false,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 56,
-    "matched_skills": [
-      "python",
-      "go",
-      "rest",
-      "api",
-      "ci/cd",
-      "rag"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "a523e21f71d6": {
-    "company": "Echodyne",
-    "title": "Principal DevOps Engineer",
-    "location": "Kirkland, WA \u2013 Hybrid",
-    "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4739206006",
-    "description": "<div class=\"content-intro\"><hr> <h3>Radar Reinvented.</h3> <blockquote> <p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA\u00ae technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you\u2019ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p> </blockquote> <hr></div><h4>Echodyne is seeking a Principal DevOps Engineer to lead the design and operation of secure CI/CD infrastructure across our firmware and software stack. In this hands-on role, you\u2019ll support Firmware Test and Application Test, help project teams move their repositories and pipelines from Jenkins to GitLab, and work with the VP of Cybersecurity to define SecOps strategy.</h4> <h3><strong><span style=\"color: rgb(0, 92, 185);\" data-darkreader-inline-color=\"\">WHO YOU ARE</span></strong></h3> <p>You set technical direction for DevOps and stay hands-on with pipeline design, infrastructure, and troubleshooting. You understand what it takes to run reliable tests on physical radar hardware and in application environments that span web interfaces, APIs, backend services, and cloud services. You work with teams to understand their build, test, and release dependencies and help them adopt shared tooling on a schedule that fits their projects.</p> <h3 style=\"line-height: normal;\"><span style=\"color: #005cb9;\" data-darkreader-inline-color=\"\"><strong>RESPONSIBILITIES</strong></span></h3> <ul> <li>Own the shared GitLab CI/CD infrastructure that supports firmware and software development, testing, and releases. Maintain reliable runners, reusable pipeline templates, and artifact management. Mentor engineers on how to use and extend those tools.</li> <li>Support firmware and software teams as they move their codebases and project pipelines from Jenkins to GitLab on their own schedules. Build on the completed infrastructure migration by helping each team map dependencies, adapt CI/CD jobs, and verify that builds, tests, and releases work in GitLab before cutover.</li> <li>Partner with Firmware Test to integrate target-hardware verification and hardware-in-the-loop (HIL) regression suites into CI/CD. Enable reliable access to shared radar benches, repeatable firmware flashing, and collection of test logs and results.</li> <li>Partner with Application Test to integrate automated UI, API, and end-to-end regression suites into CI/CD. Support repeatable setup of test envir",
-    "posted_at": "2026-12-29T19:24:46-05:00",
-    "source": "greenhouse",
-    "yoe_min": 10,
-    "yoe_max": null,
-    "opt_friendly": false,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 80,
-    "matched_skills": [
-      "python",
-      "go",
-      "rest",
-      "api",
-      "aws",
-      "rds"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "a9dff8ef876a": {
-    "company": "Echodyne",
-    "title": "Principal Firmware Test Engineer",
-    "location": "Kirkland, WA",
-    "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4739205006",
-    "description": "<div class=\"content-intro\"><hr> <h3>Radar Reinvented.</h3> <blockquote> <p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA\u00ae technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you\u2019ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p> </blockquote> <hr></div><p>We\u2019re seeking a Principal Firmware Test Engineer to lead the technical design and execution of embedded firmware verification across our radar products. In this hands-on individual contributor role, you\u2019ll report to the Sr. Software Engineering Manager, Firmware Test, and help engineering teams make release decisions based on clear, reproducible evidence.</p> <h3 style=\"line-height: normal;\"><span style=\"color: #005cb9;\" data-darkreader-inline-color=\"\"><strong>WHO YOU ARE</strong></span></h3> <p>You lead technically across projects and stay hands-on with test design, automation, and debugging on target hardware. You turn complex requirements and failure risks into practical verification plans and make sound tradeoffs between near-term release needs and long-term investment in test infrastructure. You mentor engineers, guide technical decisions, and work across teams to resolve issues that span firmware, hardware, and the test environment.</p> <p></p> <h3 style=\"line-height: normal;\"><span style=\"color: #005cb9;\" data-darkreader-inline-color=\"\"><strong>RESPONSIBILITIES</strong></span></h3> <p></p> <ul> <li>Translate the firmware verification roadmap into test strategies and plans for multiple radar products. Define measurable coverage goals and recommend release criteria based on product requirements and failure risks.</li> <li>Lead the design and implementation of shared test infrastructure, including automated regression suites, bench setups, hardware-in-the-loop (HIL) systems, and continuous integration (CI) pipelines.</li> <li>Define and execute feature-level and end-to-end verification across firmware versions and supported hardware revisions. Cover startup, interfaces, device commands, SDK interactions, updates, recovery, timing, and fault handling.</li> <li>Partner with Firmware, Hardware, Systems Engineering, Product, and Quality to improve testability early, resolve cross-team dependencies, and agree on release criteria.</li> <li>Lead the technical investigation of complex defects, from reproduction on target hardware through root-cause anal",
-    "posted_at": "2026-12-29T18:53:53-05:00",
-    "source": "greenhouse",
-    "yoe_min": 10,
-    "yoe_max": null,
-    "opt_friendly": false,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 32,
-    "matched_skills": [
-      "python",
-      "go",
-      "rest",
-      "rag"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "adb80ba4cbbd": {
-    "company": "Echodyne",
-    "title": "Principal Software Developer in Test",
-    "location": "Kirkland, WA",
-    "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4739204006",
-    "description": "<div class=\"content-intro\"><hr> <h3>Radar Reinvented.</h3> <blockquote> <p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA\u00ae technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you\u2019ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p> </blockquote> <hr></div><p>We\u2019re seeking a Principal Software Developer in Test to own the technical direction of firmware test automation and application test automation. In this hands-on individual contributor role, you\u2019ll work with Firmware Test to verify embedded firmware on target radar hardware and with Application Test to verify web applications, APIs, backend services, and workflows that span radar hardware and cloud services.</p> <p><span style=\"color: rgb(0, 92, 185);\"><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 3\">WHO YOU ARE</span></span></strong></span></p> <p>You bring software engineering discipline to test automation. You write maintainable code, design frameworks that test engineers can extend, and debug failures across firmware, hardware, applications, and test environments. You help each team decide what to automate and at which layer so tests provide timely feedback and failures are easy to reproduce. You mentor engineers through design and code reviews and stay hands-on with implementation.</p> <p><span style=\"color: rgb(0, 92, 185);\"><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 3\">RESPONSIBILITIES</span></span></strong></span></p> <ul> <li>Set technical direction for each team\u2019s test automation. Design, build, and maintain the frameworks, regression suites, and tools that support each team\u2019s verification goals.</li> <li>Partner with Firmware Test to automate verification on target radar hardware and hardware-in-the-loop (HIL) benches. Build tooling for firmware flashing, device control, test setup, and collection of logs and results across firmware versions and hardware revisions.</li> <li>Partner with Application Test to build automated UI, API, and service-level regression suites. Develop test fixtures and data setup for end-to-end workflows, including checks for data integrity, delivery timing, and recovery across radar hardware and cloud services.</li> <li>Work with DevOps and project teams to integrate firmware and application regression suites into GitLab CI/CD as each project transitions. Capture th",
-    "posted_at": "2026-12-29T18:43:43-05:00",
-    "source": "greenhouse",
-    "yoe_min": 10,
-    "yoe_max": null,
-    "opt_friendly": false,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 68,
-    "matched_skills": [
-      "python",
-      "go",
-      "rest",
-      "api",
-      "ci/cd",
-      "rag"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "2599dd0b5c5e": {
-    "company": "Echodyne",
-    "title": "Senior PCB Design Engineer ",
-    "location": "Kirkland, WA",
-    "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4727031006",
-    "description": "<div class=\"content-intro\"><hr> <h3>Radar Reinvented.</h3> <blockquote> <p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA\u00ae technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you\u2019ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p> </blockquote> <hr></div><h2><span style=\"color: #005cb9;\" data-darkreader-inline-color=\"\">Echodyne is seeking a Senior PCB Design Engineer to join our fast-growing team.&nbsp;</span></h2> <h3><strong><span style=\"color: rgb(0, 92, 185);\" data-darkreader-inline-color=\"\">ROLE OVERVIEW</span></strong></h3> <p><span data-contrast=\"auto\">High-performance printed circuit boards are critical to Echodyne\u2019s advanced radar products. Echodyne is seeking a Senior PCB Design Engineer to join our PCB Design team and own complex board designs for our radar products and&nbsp;related&nbsp;hardware.</span><span data-ccp-props=\"{&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:0}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">In this role, you will work closely with Analog/Mixed-Signal (AMS), RF, Mechanical, and Manufacturing Engineering, as well as external suppliers, to translate schematics, performance requirements, and physical constraints into high-performance, reliable, and manufacturable designs.&nbsp;You will play a key role&nbsp;throughout&nbsp;the product lifecycle, from layout planning&nbsp;and design release&nbsp;through&nbsp;new product introduction (NPI), production, and sustaining.&nbsp;The ideal candidate brings strong hands-on PCB design expertise,&nbsp;with&nbsp;sound technical judgment, and effective cross-functional collaboration.</span><span data-ccp-props=\"{&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:0}\">&nbsp;</span></p> <h3 style=\"line-height: normal;\"><span style=\"color: #005cb9;\" data-darkreader-inline-color=\"\"><strong>RESPONSIBILITIES</strong></span></h3> <ul> <li data-leveltext=\"\uf0b7\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;\uf0b7&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Independently plan and drive assigned PCB d",
-    "posted_at": "2026-12-31T14:45:57-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": false,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 32,
-    "matched_skills": [
-      "go",
-      "rest",
-      "rds",
-      "rag"
-    ],
-    "age_days": 1,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "704e617d1203": {
-    "company": "Cohere Health",
-    "title": "Data Scientist ",
-    "location": "United States",
-    "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8239060003",
-    "description": "<p><strong>Opportunity Overview:&nbsp;</strong></p> <p>We are looking for innovative and creative individuals who seize opportunities to uncover hidden drivers, impacts, and key influences to support our product, leadership and clinical teams by applying optimization and statistical methods on a variety of data. You will work closely with the clinical program and product teams to support decision-making and will dig into a wide range of strategic and clinical problems.</p> <p>As a growing organization, we have built a team of talented and experienced people who are passionate about helping providers and patients and this is a position that offers the ability to make a substantial impact on the company with rapid growth opportunities. You will be part of a growing data science team within the technology organization.&nbsp;</p> <p>This is a remote-first role that may require travel to Boston, MA for new hire onboarding and occasional in-person team meetings and company events.</p> <p><strong>What you\u2019ll do:</strong></p> <ul> <li>Drive strategic data science initiatives that shape the product roadmap and directly influence business outcomes alongside cross-functional partners.</li> <li>Own data science projects end-to-end, from requirements gathering and risk identification through delivery and stakeholder communication.</li> <li>Lead causal inference and deep-dive analyses across healthcare claims, EHR, and product data to surface insights that drive measurable impact.</li> <li>Apply advanced techniques including large language models and stochastic optimization to accelerate decision-making.</li> <li>Translate complex findings into clear narratives for clinical, business, and executive audiences using strong data visualization practices.</li> <li>Mentor junior data scientists through code reviews, coaching on statistical best practices, and effective communication with non-technical stakeholders.</li> </ul> <p><strong>What you\u2019ll need:</strong></p> <ul> <li>2+ years of hands-on data science experience in healthcare, ideally at a healthcare analytics or population health organization where outcomes directly shaped the work</li> <li>MS or higher in data science, statistics, mathematics, engineering, or a related field</li> <li>Experience leading data science work that has influenced product direction and business results</li> <li>Strong foundation in causal inference, intervention analysis, trend identification, and predictive modeling using real-world healthcare data</li> <li>Proficiency in Python and distributed computing frameworks, with experience building and deploying models in production</li> <li>Experience with prompt engineering and working with large language models, including applied use of deep learning architectures</li> <li>Familiarity with AWS cloud infrastructure, data visualization tools, and graph databases<strong> </strong>is a plus</li> </ul> <p><strong>Pay &amp; Perks:</strong></p> <p>\ud83d\udcbb Fully remote opportunity with about 5% tra",
-    "posted_at": "2026-12-29T16:52:35-05:00",
-    "source": "greenhouse",
-    "yoe_min": 2,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 12,
-    "sponsor_cert": 100.0,
-    "match_score": 68,
-    "matched_skills": [
-      "python",
-      "go",
-      "api",
-      "aws",
-      "agent",
-      "agentic"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "671b87af9728": {
-    "company": "CVS Health",
-    "title": "Principal Data Scientist - Aetna Medicare",
-    "location": "NY - New York",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/NY---New-York/Principal-Data-Scientist---Aetna-Medicare_R1133816",
-    "description": "Principal Data Scientist - Aetna Medicare",
-    "posted_at": "2026-12-30",
+  "22719b45b5f9": {
+    "company": "Workday",
+    "title": "Principal Software Development Engineer - Database Engineering",
+    "location": "USA, CA, Pleasanton",
+    "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Principal-Software-Development-Engineer---Database-Engineering_JR-0111447",
+    "description": "Principal Software Development Engineer - Database Engineering",
+    "posted_at": "2026-12-28",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
     "opt_friendly": true,
-    "sponsor_tier": "medium",
+    "sponsor_tier": "high",
     "sponsors_visa": true,
-    "sponsor_cases": 12,
+    "sponsor_cases": 53,
     "sponsor_cert": 100.0,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 3,
+    "age_days": 5,
     "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
     "open": true
   },
-  "36c02ea07887": {
-    "company": "CVS Health",
-    "title": "Senior Data Scientist - Pricing Optimization",
-    "location": "Chicago-525 West Monroe",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Chicago-525-West-Monroe/Senior-Data-Scientist---Pricing-Optimization_R1134680",
-    "description": "Senior Data Scientist - Pricing Optimization",
-    "posted_at": "2026-12-30",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 12,
-    "sponsor_cert": 100.0,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "8a3d9fe01b49": {
-    "company": "Centene",
-    "title": "Application Development Engineer II",
-    "location": "Remote-MO",
-    "url": "https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Application-Development-Engineer-II_1680970",
-    "description": "Application Development Engineer II",
-    "posted_at": "2026-12-31",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 35,
-    "sponsor_cert": 80.0,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "62a805dc667d": {
-    "company": "Jabil",
-    "title": "Line lead Test Engineering",
-    "location": "Florence, KY",
-    "url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Florence-KY/Line-lead-Test_J2465491",
-    "description": "Line lead Test Engineering",
-    "posted_at": "2026-12-31",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 13,
-    "sponsor_cert": 100.0,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "fa17475ba6b4": {
-    "company": "Humana",
-    "title": "Senior Software Engineer",
-    "location": "Louisville KY",
-    "url": "https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Louisville-KY/Senior-Software-Engineer_R-428186",
-    "description": "Senior Software Engineer",
-    "posted_at": "2027-01-01",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 80,
-    "sponsor_cert": 97.5,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 1,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "a768b1820fff": {
-    "company": "Humana",
-    "title": "Lead, Threat and Vulnerability Engineer",
-    "location": "Louisville KY",
-    "url": "https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Louisville-KY/Lead-Vulnerability-Management_R-437485",
-    "description": "Lead, Threat and Vulnerability Engineer",
-    "posted_at": "2026-12-29",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 80,
-    "sponsor_cert": 97.5,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "f2464555cde3": {
-    "company": "Mastercard",
-    "title": "Principal Software Engineer",
-    "location": "O'Fallon, Missouri",
-    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/OFallon-Missouri/Principal-Software-Engineer_R-289170",
-    "description": "Principal Software Engineer",
-    "posted_at": "2026-12-31",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 137,
-    "sponsor_cert": 98.5,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "c08f7aae236a": {
-    "company": "Mastercard",
-    "title": "Lead Software Engineer (Architecture)",
-    "location": "O'Fallon, Missouri",
-    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/OFallon-Missouri/Lead-Software-Engineer--Architect-_R-293394-1",
-    "description": "Lead Software Engineer (Architecture)",
-    "posted_at": "2026-12-30",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 137,
-    "sponsor_cert": 98.5,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "d55ed4edd665": {
-    "company": "Mastercard",
-    "title": "Lead Software Engineer",
-    "location": "O'Fallon, Missouri",
-    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/OFallon-Missouri/Lead-Software-Engineer_R-295586",
-    "description": "Lead Software Engineer",
-    "posted_at": "2026-12-29",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 137,
-    "sponsor_cert": 98.5,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 4,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "b2e4e124416d": {
-    "company": "Nordstrom",
-    "title": "Product Developer - Women's Active Apparel - Hybrid (Seattle, WA)",
-    "location": "Seattle, WA",
-    "url": "https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Seattle-WA/Product-Developer---Women-s-Active-Apparel---Hybrid--Seattle--WA-_R-905821",
-    "description": "Job Description NOTE: This position is offered as a hybrid role in the Seattle, WA area. You must be willing to work in office at the Nordstrom Seattle office a minimum of 4 days/week in order to be considered for this position. As a Product Developer, you will drive the development of our Nordstrom-owned private label product. Using your product expertise and strong negotiation skills, you will build products that meet cost and quality standards. You will partner with internal teams including merchandising, design, and technical design, along with a network of external vendor partners, to create compelling seasonal assortments. Imagine the impact you will have on the products we make and deliver to our Nordstrom customers! A day in the life\u2026 Develop products that are engineered to cost standards. Review prototypes for quality, brand aesthetic, and design intent that meets minimum order quantities and follows line plan Meet product development milestones and calendar due dates with pre-production tracking and reporting (prototype, color, sample yardage, testing, etc.) Negotiate with vendors through product lifecycle i.e. costing, time and action, minimums, etc. Create, revise and manage tech packs and prototypes through accurate and timely PLM system updates Place developed and adopted styles in accordance with the Sourcing Strategy and provide ongoing recommendations to support evolution Review and reconcile failed garment and fabric test reports You own this if you have\u2026 Minimum 3 years\u2019 experience in product development, design or production in garment manufacturing. Bachelor\u2019s Degree preferred Knowledge of raw materials and garment construction Experience working with domestic and international manufacturers. Strong problem solving and negotiating skills Clear and effective written and verbal communication and strong interpersonal, multi-task and prioritization skills Ability to demonstrate capabilities through a costing exercise Proficiency in Excel and Outlook. Experience with Adobe Illustrator and Product Lifecycle Management preferred Pay Range Details The pay range(s) below has been provided in compliance with state specific laws. Pay ranges may be different for other locations. Pay offers are dependent on the location, as well as job-related knowledge, skills, and experience. $80,000.00 - $132,000.00 Annual We\u2019ve got you covered\u2026 Our employees are our most important asset and that\u2019s reflected in our benefits. Nordstrom is proud to offer a variety of benefits to support employees and their families, including: Medical/Vision, Dental, Retirement and Paid Time Away Life Insurance and Disability Merchandise Discount and EAP Resources This position may be eligible for performance-based incentives/bonuses. Benefits include 401k, medical/vision/dental/life/disability insurance options, PTO accruals, Holidays, and more. Eligibility requirements may apply based on location, job level, classification, and length of employment. Learn more in the N",
-    "posted_at": "2026-12-30",
-    "source": "workday",
+  "793ba76908fd": {
+    "company": "EliseAI",
+    "title": "Senior DevOps Engineer",
+    "location": "New York City",
+    "url": "https://jobs.ashbyhq.com/EliseAI/c4bb80d3-b9e3-4961-97c7-0a394f2febe0",
+    "description": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone. - Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place. - Healthcare: We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork. With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission. Learn more about our Engineering, Product, and Research teams and how we build at EliseAI here https://eliseai.com/engineering. About The Role As a DevOps Engineer at EliseAI, you will own the systems and processes that support reliable software deployment across multiple environments. You\u2019ll be responsible for managing configuration, maintaining deployment workflows, and ensuring operational consistency as our infrastructure scales. This role requires close collaboration across engineering, product, and platform teams to support end-to-end delivery\u2014from development through production. You\u2019ll help build the foundation for how we deploy, monitor, and scale our systems as the company continues to grow. Key Responsibilities - Build, maintain, and improve infrastructure using AWS and modern DevOps practices - Design and implement monitoring, alerting, and incident response systems to ensure high availability - Automate deployment pipelines and manage CI/CD workflows - Collaborate with engineers to identify and resolve performance, scalability, and reliability issues - Improve system security and auditability across environments - Evaluate and introduce new tools and technologies to enhance operations Requirements - 3+ years of DevOps or infrastructure engineering experience, preferably at a high-growth startup - Strong AWS experience, including services like EC2, ECS, RDS, Lambda, and IAM - Proficiency in scripting languages (preferably Python) and infrastructure-as-code tools (e.g., Terraform) - Strong software engineering fundamentals and ability to debug and optimize complex systems - Experience with CI/CD systems such as GitHub Actions or similar - Ability to thrive in a fast-paced environment and take ownership of large initiatives from day one - Willingness to work in person at our office 5 days a week Why Join Growth and impact. It\u2019s not often that yo",
+    "posted_at": "2027-01-02T03:31:08.832+00:00",
+    "source": "ashby",
     "yoe_min": 3,
     "yoe_max": null,
     "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 42,
-    "sponsor_cert": 95.2,
-    "match_score": 40,
+    "sponsor_tier": null,
+    "sponsors_visa": false,
+    "sponsor_cases": null,
+    "sponsor_cert": null,
+    "match_score": 80,
     "matched_skills": [
-      "go",
+      "python",
       "rest",
       "aws",
+      "lambda",
+      "ec2",
       "rds"
     ],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "open": true
+  },
+  "6f20ed035cf5": {
+    "company": "Motorola",
+    "title": "Embedded Software Engineer",
+    "location": "Allen, TX (TX139)",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451",
+    "description": "Embedded Software Engineer",
+    "posted_at": "2026-12-29",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 26,
+    "sponsor_cert": 92.3,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 4,
+    "fresh": false,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "open": true
+  },
+  "7e967b1c7277": {
+    "company": "Uhaul",
+    "title": "Software Developer",
+    "location": "Tempe, Arizona",
+    "url": "https://uhaul.wd1.myworkdayjobs.com/en-US/UhaulJobs/job/Tempe-Arizona/Software-Developer_R262123-1",
+    "description": "Software Developer",
+    "posted_at": "2026-12-29",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 14,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 4,
+    "fresh": false,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "open": true
+  },
+  "d912a9b0522f": {
+    "company": "Uhaul",
+    "title": "Data Engineer",
+    "location": "Phoenix, Arizona",
+    "url": "https://uhaul.wd1.myworkdayjobs.com/en-US/UhaulJobs/job/Phoenix-Arizona/Data-Engineer_R261758",
+    "description": "Data Engineer",
+    "posted_at": "2026-12-29",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 14,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 4,
+    "fresh": false,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "open": true
+  },
+  "a802c79f73d3": {
+    "company": "Santander",
+    "title": "BI developer (Qlik/Power BI)",
+    "location": "Miami",
+    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Miami/BI-developer--Qlik-Power-BI-_Req1643799",
+    "description": "BI developer (Qlik/Power BI)",
+    "posted_at": "2026-12-30",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 12,
+    "sponsor_cert": 91.7,
+    "match_score": 8,
+    "matched_skills": [],
     "age_days": 3,
     "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
     "open": true
   },
-  "c80f0fccb1b6": {
-    "company": "Schweitzer Engineering Laboratories",
-    "title": "Development Lead Engineer - Power Distribution & Reclosing",
-    "location": "Washington, Pullman",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Washington---Pullman/Development-Lead-Engineer---Power-Distribution---Reclosing_2026-19781",
-    "description": "Development Lead Engineer - Power Distribution & Reclosing",
+  "7132df0ddc06": {
+    "company": "Bloomberg",
+    "title": "Business Intelligence Developer",
+    "location": "Arlington, VA - 1801 S B",
+    "url": "https://bloomberg.wd1.myworkdayjobs.com/en-US/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Business-Intelligence-Developer_146473",
+    "description": "Business Intelligence Developer",
+    "posted_at": "2026-12-30",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 127,
+    "sponsor_cert": 99.2,
+    "match_score": 8,
+    "matched_skills": [],
+    "age_days": 3,
+    "fresh": false,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "open": true
+  },
+  "280c95eab809": {
+    "company": "Blackstone",
+    "title": "Blackstone Data Science Product Engineering, Vice President",
+    "location": "New York",
+    "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/bx_external_site/job/New-York/Blackstone-Data-Science-Product-Engineering--Vice-President_46255",
+    "description": "Blackstone Data Science Product Engineering, Vice President",
     "posted_at": "",
     "source": "workday",
     "yoe_min": null,
@@ -6351,83 +5903,14 @@
     "opt_friendly": true,
     "sponsor_tier": "medium",
     "sponsors_visa": true,
-    "sponsor_cases": 13,
-    "sponsor_cert": 100.0,
-    "match_score": 8,
+    "sponsor_cases": 19,
+    "sponsor_cert": 42.1,
+    "match_score": 20,
     "matched_skills": [],
     "age_days": null,
     "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "07a6ad723aa0": {
-    "company": "Schweitzer Engineering Laboratories",
-    "title": "RTL Engineer",
-    "location": "Washington - Pullman",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Washington---Pullman/RTL-Engineer_2025-18064",
-    "description": "RTL Engineer",
-    "posted_at": "",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 13,
-    "sponsor_cert": 100.0,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": null,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "edb0af475feb": {
-    "company": "Schweitzer Engineering Laboratories",
-    "title": "Senior VHDL RTL Digital Logic Engineer",
-    "location": "Washington - Pullman",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Washington---Pullman/Senior-VHDL-RTL-Digital-Logic-Engineer_2026-22842",
-    "description": "Senior VHDL RTL Digital Logic Engineer",
-    "posted_at": "",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 13,
-    "sponsor_cert": 100.0,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": null,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "open": true
-  },
-  "c16b35b13f94": {
-    "company": "Schweitzer Engineering Laboratories",
-    "title": "Engineering Project Manager III",
-    "location": "Washington - Pullman",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Washington---Pullman/Engineering-Project-Manager-III_2026-26565",
-    "description": "Engineering Project Manager III",
-    "posted_at": "",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 13,
-    "sponsor_cert": 100.0,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": null,
-    "fresh": false,
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
     "open": true
   }
 }
